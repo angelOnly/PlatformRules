@@ -1,0 +1,20 @@
+{
+  "name": "creatorbrain-local",
+  "interface": {
+    "displayName": "CreatorBrain 本机插件"
+  },
+  "plugins": [
+    {
+      "name": "creatorbrain",
+      "source": {
+        "source": "local",
+        "path": "./plugins/creatorbrain"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

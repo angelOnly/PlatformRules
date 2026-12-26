@@ -1,0 +1,239 @@
+[
+  {
+    "id": "X01",
+    "scope": "twitter",
+    "stages": [
+      "account"
+    ],
+    "kind": "禁止",
+    "categories": [],
+    "title": "非 API 网页自动化",
+    "check": "X 明确禁止用脚本操作站点等非 API 自动化，可能永久停号。留给人点击最后一步不能消除前面的脚本操作。",
+    "advice": "全程由本人操作网页与合规使用官方 API 是两条路径。离线准备文案不等于操作网站。须看实际流程，不从视频话题推断。",
+    "source": "xautos",
+    "section": "Ground Rules, Don’t",
+    "excerpt": "Use non-API-based forms of automation"
+  },
+  {
+    "id": "X02",
+    "scope": "twitter",
+    "stages": [
+      "account",
+      "copy"
+    ],
+    "kind": "禁止",
+    "categories": [],
+    "title": "复制、删发和批量推广",
+    "check": "反复发相同或高度相似的帖子、反复删除重发、跨账号协同重复放大流量受禁止。",
+    "advice": "需历史或协调证据。一次发布、本人修改草稿、跨不同平台正常分发不能单独证明刷量。",
+    "source": "xauth",
+    "section": "Content Spam",
+    "excerpt": "posting and deleting the same content repeatedly"
+  },
+  {
+    "id": "X03",
+    "scope": "twitter",
+    "stages": [
+      "copy"
+    ],
+    "kind": "禁止",
+    "categories": [],
+    "title": "滥用标签与无关回复",
+    "check": "大量无关标签、操纵热门讨论、借无关回复推广、活跃内容大多为无评论说明的重复外链等受限制。",
+    "advice": "合并首行、正文、话题后判断是否相关。没有统一标签数阈值，不将单个正常引用视为垃圾信息。",
+    "source": "xauth",
+    "section": "Content Spam",
+    "excerpt": "excessive, unrelated hashtags"
+  },
+  {
+    "id": "X04",
+    "scope": "twitter",
+    "stages": [
+      "script",
+      "copy",
+      "account"
+    ],
+    "kind": "禁止",
+    "categories": [],
+    "title": "协同操纵互动",
+    "check": "组织交换赞、转帖、关注，付费虚增指标或滥用自动互动影响流量。",
+    "advice": "去除互刷安排，区分自然讨论和组织性操纵。不能直接套用视频号的互动条款。",
+    "source": "xauth",
+    "section": "Engagement Spam",
+    "excerpt": "coordinating to exchange engagement"
+  },
+  {
+    "id": "X05",
+    "scope": "twitter",
+    "stages": [
+      "topic",
+      "script",
+      "visual"
+    ],
+    "kind": "禁止",
+    "categories": [
+      "ai",
+      "news"
+    ],
+    "title": "有害误导合成媒体",
+    "check": "不得欺骗性分享可能导致严重危害或公共混乱的伪造、篡改或脱离语境的媒体。",
+    "advice": "核实出处及真实程度，对模拟场景明示性质。普通 AI 工具实测本身不足以触发。",
+    "source": "xauth",
+    "section": "Synthetic and Manipulated Media",
+    "excerpt": "misleading media"
+  },
+  {
+    "id": "X06",
+    "scope": "twitter",
+    "stages": [
+      "topic",
+      "script",
+      "copy",
+      "visual"
+    ],
+    "kind": "禁止",
+    "categories": [],
+    "title": "身份、隐私和人身安全",
+    "check": "禁止恶意冒充、未经许可曝光个人隐私、定向骚扰、仇恨攻击、煽动暴力及儿童性剥削。",
+    "advice": "先区分新闻转述、公共机构信息与个人隐私，保护当事人信息。",
+    "source": "xrules",
+    "section": "Safety、Authenticity",
+    "excerpt": "Private Information"
+  },
+  {
+    "id": "X07",
+    "scope": "twitter",
+    "stages": [
+      "topic",
+      "account"
+    ],
+    "kind": "限制推荐",
+    "categories": [],
+    "title": "可见和推荐是两件事",
+    "check": "有害或边缘攻击性内容、待审核疑似违规作品、近期违规或疑似垃圾账号可能不进入非关注推荐等场景。",
+    "advice": "区分作者主页可见、搜索、推荐和账号限制。播放量不足以证明处置。",
+    "source": "xreco",
+    "section": "Content / Accounts ineligible for recommendations",
+    "excerpt": "Accounts that are thought to be engaged in spammy behavior"
+  },
+  {
+    "id": "X08",
+    "scope": "twitter",
+    "stages": [
+      "topic",
+      "script"
+    ],
+    "kind": "倡导",
+    "categories": [],
+    "title": "有效交流",
+    "check": "推荐系统使用兴趣、社交网络、观看和互动等多类信号，强调健康对话。",
+    "advice": "说明视频能解决的问题，提供必要的背景，不承诺某种格式必获推荐。",
+    "source": "xreco",
+    "section": "Recommending responsibly",
+    "excerpt": "healthy conversations"
+  },
+  {
+    "id": "X09",
+    "scope": "twitter",
+    "stages": [
+      "copy",
+      "declaration"
+    ],
+    "kind": "必须",
+    "categories": [
+      "marketing"
+    ],
+    "title": "付费合作披露",
+    "check": "第三方品牌提供报酬或激励以推广产品或服务时，自然发布的合作帖必须打开 Paid Partnership，另查禁止行业。",
+    "advice": "确认利益关系和商品类别。单纯报道某家产品不证明存在合作。",
+    "source": "xpaid",
+    "section": "Rules for Paid Partnerships",
+    "excerpt": "Paid Partnership"
+  },
+  {
+    "id": "X10",
+    "scope": "twitter",
+    "stages": [
+      "declaration"
+    ],
+    "kind": "接口能力",
+    "categories": [
+      "ai"
+    ],
+    "title": "AI 媒体声明",
+    "check": "官方发帖接口有 made_with_ai 与 paid_partnership 两个独立字段。字段存在不等于所有 AI 辅助写作都有统一强制义务。",
+    "advice": "核对最终媒体与实际页面，含生成媒体时建议如实披露。不要推断使用网页还是接口。",
+    "source": "xpcreate",
+    "section": "请求体字段",
+    "excerpt": "Disclose that the tweet contains AI-generated media"
+  },
+  {
+    "id": "X11",
+    "scope": "twitter",
+    "stages": [
+      "visual",
+      "declaration"
+    ],
+    "kind": "创收条件",
+    "categories": [
+      "ai",
+      "game"
+    ],
+    "title": "武装冲突模拟内容",
+    "check": "对适用 X 创收规则的账号，AI 生成的武装冲突内容须明确披露，逼真游戏模拟武装冲突也须标注合成。",
+    "advice": "核实是否属于该场景与创收范围，普通游戏开发讲解不自动适用。",
+    "source": "xmon",
+    "section": "Videos depicting armed conflict",
+    "excerpt": "realistic video game depictions of armed conflict"
+  },
+  {
+    "id": "X12",
+    "scope": "twitter",
+    "stages": [
+      "account",
+      "appeal"
+    ],
+    "kind": "处置说明",
+    "categories": [],
+    "title": "限制范围与申诉",
+    "check": "可能移出推荐、搜索、时间线或下调回复。如果认为处置有误，可以申诉。",
+    "advice": "区分单帖触达和账号停用。有通知时保存完整通知和相关操作。",
+    "source": "xauth",
+    "section": "Restricting Reach、Appeals",
+    "excerpt": "Restricting Reach"
+  },
+  {
+    "id": "X13",
+    "scope": "twitter",
+    "stages": [
+      "appeal"
+    ],
+    "kind": "处置说明",
+    "categories": [],
+    "title": "停用账号申诉入口",
+    "check": "完成页面要求后仍无法恢复且认为是误判时，用被停账号登录后从帮助页打开申诉。",
+    "advice": "提供真实时间线及证据，不虚构原因。",
+    "source": "xappeal",
+    "section": "File an appeal",
+    "excerpt": "File an appeal"
+  },
+  {
+    "id": "X14",
+    "scope": "twitter",
+    "stages": [
+      "script",
+      "copy",
+      "visual"
+    ],
+    "kind": "禁止",
+    "categories": [
+      "news"
+    ],
+    "title": "脱离语境传播真实影像",
+    "check": "真实影像若被刻意配上误导性时间、地点、身份或出处，并可能引发广泛公共混乱、危害公共安全或造成严重伤害，也在管控范围。",
+    "advice": "核对影像语境及危害条件，不能将一般数字缺出处一律认定为 X 有害合成媒体。",
+    "source": "xauth",
+    "section": "Out-of-context",
+    "excerpt": "false or misleading context surrounding the source"
+  }
+]

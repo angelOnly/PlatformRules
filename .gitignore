@@ -1,0 +1,32 @@
+# 机器配置与运行数据
+.env
+.env.*
+!.env.example
+config.yml
+config.yaml
+/config/
+/data/
+/logs/
+*.log
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.tmp
+
+# 只保留原稿，派生文件由本地重新生成
+/build/
+/运营手册/目录.md
+/运营手册/离线阅读.html
+/docs/通用Agent开发与Skill验证/公司开发资料/
+.DS_Store
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+node_modules/
+dist/
+.ruff_cache/

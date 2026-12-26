@@ -1,0 +1,244 @@
+[
+  {
+    "id": "YT01",
+    "scope": "youtube",
+    "stages": [
+      "topic",
+      "script",
+      "copy"
+    ],
+    "kind": "禁止",
+    "categories": [],
+    "title": "误导性点击诱饵",
+    "check": "蓄意用标题、缩略图或说明承诺视频没有的内容，尤其拿片段冒充完整内容。",
+    "advice": "检查承诺是否兑现以及是否存在误导。限定样本、演示与可用产品有区别，不能从一句悬念直接推断恶意。",
+    "source": "ytsp",
+    "section": "恶意点击诱饵",
+    "excerpt": "恶意点击诱饵"
+  },
+  {
+    "id": "YT02",
+    "scope": "youtube",
+    "stages": [
+      "topic",
+      "account",
+      "visual"
+    ],
+    "kind": "禁止",
+    "categories": [
+      "ai"
+    ],
+    "title": "自动化或合成式批量制作",
+    "check": "使用 AI 或自动化大量散播高度相似的重复内容属于垃圾内容。测试工具或发布少数版本不能单独证明滥用。",
+    "advice": "需要同频道或协同频道的多条样本，比较独立观点、演示和画面。",
+    "source": "ytsp",
+    "section": "自动化或合成式批量制作",
+    "excerpt": "大量散播重复内容"
+  },
+  {
+    "id": "YT03",
+    "scope": "youtube",
+    "stages": [
+      "topic",
+      "script",
+      "visual"
+    ],
+    "kind": "禁止",
+    "categories": [],
+    "title": "缺少原创增量的搬运",
+    "check": "直接搬运其他网站或视频，未增加原创解说、教育价值或独特剪辑属于垃圾内容。",
+    "advice": "检查实际片段与新增解说。原创评论和素材许可是两项不同问题。",
+    "source": "ytsp",
+    "section": "搬运内容",
+    "excerpt": "未加入任何个人原创元素"
+  },
+  {
+    "id": "YT04",
+    "scope": "youtube",
+    "stages": [
+      "script",
+      "copy",
+      "account"
+    ],
+    "kind": "禁止",
+    "categories": [],
+    "title": "虚假互动与互订",
+    "check": "禁止机器人、强制或奖励诱导虚增互动及有组织互订互粉。可正常邀请点赞、评论、订阅。",
+    "advice": "判断有无交换条件和操纵目的，普通邀请本身不判违规。",
+    "source": "ytsp",
+    "section": "操纵互动、虚假互动",
+    "excerpt": "可以正常邀请观看者点赞、评论或订阅"
+  },
+  {
+    "id": "YT05",
+    "scope": "youtube",
+    "stages": [
+      "script",
+      "copy"
+    ],
+    "kind": "禁止",
+    "categories": [
+      "marketing",
+      "finance"
+    ],
+    "title": "导流骗局与诈骗",
+    "check": "唯一目的为把用户带离站内的诱饵、恶意网站、假客服、快速致富骗局等受禁。",
+    "advice": "区分可信引用和恶意诱骗，不把一切外链视为违规。",
+    "source": "ytsp",
+    "section": "平台外引流、诈骗",
+    "excerpt": "快速致富"
+  },
+  {
+    "id": "YT06",
+    "scope": "youtube",
+    "stages": [
+      "topic",
+      "script",
+      "visual"
+    ],
+    "kind": "风险提示",
+    "categories": [
+      "minors"
+    ],
+    "title": "暴力、危险与未成年人",
+    "check": "核查仇恨、伤害儿童、教唆危险活动、血腥暴力及色情。教育、纪实、科学、艺术语境有可能构成例外。",
+    "advice": "注明教育目的，避免以伤害画面吸睛。例外须结合成片，不能直接承诺豁免。",
+    "source": "ytcom",
+    "section": "敏感内容、暴力或危险内容、EDSA",
+    "excerpt": "EDSA"
+  },
+  {
+    "id": "YT07",
+    "scope": "youtube",
+    "stages": [
+      "topic",
+      "account",
+      "visual"
+    ],
+    "kind": "创收条件",
+    "categories": [],
+    "title": "模板化与重复使用",
+    "check": "重复、批量制作的内容可能失去频道创收资格，另有二次利用审核。不可把创收限制直接推成推荐处罚。",
+    "advice": "检查频道整体差异与教育、评论贡献，另查版权。",
+    "source": "ytmon",
+    "section": "2025 年 7 月 15 日说明",
+    "excerpt": "重复或批量制作"
+  },
+  {
+    "id": "YT08",
+    "scope": "youtube",
+    "stages": [
+      "account",
+      "appeal"
+    ],
+    "kind": "处置说明",
+    "categories": [],
+    "title": "广告状态与分发",
+    "check": "广告是否启用本身不决定推荐。话题热度、观众转移等也会改变流量。",
+    "advice": "先查具体处置通知及流量来源，再比较同主题观众反馈。",
+    "source": "ytalg",
+    "section": "广告创收状态、流量减少常见问题",
+    "excerpt": "长期满意度"
+  },
+  {
+    "id": "YT09",
+    "scope": "youtube",
+    "stages": [
+      "script",
+      "visual",
+      "declaration"
+    ],
+    "kind": "必须",
+    "categories": [
+      "ai"
+    ],
+    "title": "AI 使用披露",
+    "check": "让真人显得说了未说的话、实质改动真实事件或地点、生成逼真未发生场景、AI 生成音乐等按官方要求披露。仅披露不限制受众或创收。",
+    "advice": "在工作室的 AI 使用情况中据实回答。仿真人声或通用合成配音不能只凭文字一概选否，先确认声音与写实程度。",
+    "source": "ytai",
+    "section": "披露情形、示例和风险",
+    "excerpt": "仅披露 AI 内容不会限制视频的观众群"
+  },
+  {
+    "id": "YT10",
+    "scope": "youtube",
+    "stages": [
+      "script",
+      "declaration"
+    ],
+    "kind": "例外说明",
+    "categories": [
+      "ai"
+    ],
+    "title": "辅助创作与本人声音",
+    "check": "仅用 AI 改大纲、脚本、标题、缩略图、做字幕或克隆本人声音旁白，及非写实动画，在无需披露示例内。",
+    "advice": "仍核查是否同时存在写实合成或生成音乐。该例外不适用于其他平台。",
+    "source": "ytai",
+    "section": "展开“无需披露”示例"
+  },
+  {
+    "id": "YT11",
+    "scope": "youtube",
+    "stages": [
+      "copy",
+      "declaration"
+    ],
+    "kind": "必须",
+    "categories": [
+      "marketing"
+    ],
+    "title": "付费宣传",
+    "check": "有受偿产品植入、代言、赞助等关系时须勾选付费宣传。",
+    "advice": "确认实际商业关系，不从产品名称推定赞助。与 AI 披露分开处理。",
+    "source": "ytpaid",
+    "section": "付费宣传声明",
+    "excerpt": "必须在视频详细信息中选中付费宣传内容复选框"
+  },
+  {
+    "id": "YT12",
+    "scope": "youtube",
+    "stages": [
+      "topic",
+      "declaration"
+    ],
+    "kind": "必须",
+    "categories": [
+      "minors"
+    ],
+    "title": "儿童受众",
+    "check": "每条视频须准确声明是否面向儿童。考虑实际目标受众及演员、活动、故事等因素。",
+    "advice": "动画、游戏、适合全年龄都不能单独决定。核对受众后再选。",
+    "source": "ytkids",
+    "section": "面向儿童标准",
+    "excerpt": "必须指明自己的视频是否属于面向儿童的内容"
+  },
+  {
+    "id": "YT13",
+    "scope": "youtube",
+    "stages": [
+      "appeal"
+    ],
+    "kind": "处置说明",
+    "categories": [],
+    "title": "警示申诉",
+    "check": "警告或警示可在 6 个月内申诉，内容移除最长 1 年，版权另走对应流程。删除视频不能消除警示且会影响申诉。",
+    "advice": "先核对工作室通知和具体政策，保留视频证据后再决定怎么处理。",
+    "source": "ytapp",
+    "section": "申诉说明",
+    "excerpt": "删除相关视频并不能消除警示"
+  },
+  {
+    "id": "EXP04",
+    "scope": "youtube",
+    "stages": [
+      "experience"
+    ],
+    "kind": "经验",
+    "categories": [],
+    "title": "创收资格变化",
+    "check": "作者自述多个故事类频道同时因同质化失去 YPP 资格。",
+    "advice": "仅作复盘案例，不能据此判定限流、版权侵权或通用处罚强度。",
+    "source": "ayt",
+    "section": "生财个案·同质化"
+  }
+]

@@ -1,0 +1,241 @@
+[
+  {
+    "id": "RH01",
+    "scope": "xhs",
+    "stages": [
+      "topic",
+      "script",
+      "copy",
+      "visual"
+    ],
+    "kind": "风险提示",
+    "categories": [],
+    "title": "缺乏真实体验的产品分享",
+    "check": "社区规范将无真实体验、未还原真实感受、过分参照商家指引等列为不鼓励的分享方式。",
+    "advice": "区分亲身体验、公开资料分析和商家观点，不替用户虚构经历。",
+    "source": "red",
+    "section": "4.1.4",
+    "excerpt": "无真实体验经历、未还原真实感受"
+  },
+  {
+    "id": "RH02",
+    "scope": "xhs",
+    "stages": [
+      "script",
+      "copy",
+      "visual"
+    ],
+    "kind": "限制推荐",
+    "categories": [],
+    "title": "夸张猎奇标题",
+    "check": "夸张、猎奇和图文不符可能受调控，须结合内容是否兑现来判断。",
+    "advice": "限定测试对象、周期和结论，核对封面承诺。感叹号、问号本身不构成违规。",
+    "source": "rreal",
+    "section": "真诚分享·避免夸张猎奇吸引点击"
+  },
+  {
+    "id": "RH03",
+    "scope": "xhs",
+    "stages": [
+      "script",
+      "copy",
+      "visual"
+    ],
+    "kind": "禁止",
+    "categories": [
+      "marketing"
+    ],
+    "title": "引导站外交易",
+    "check": "不得绕过官方工具，通过个人联系方式、二维码、外站账号等引导站外或线下交易。",
+    "advice": "用官方交易工具。区分交易邀约和正常的工具名称、公开出处、投诉热线。",
+    "source": "rreal",
+    "section": "有序经营·通过平台工具完成交易"
+  },
+  {
+    "id": "RH04",
+    "scope": "xhs",
+    "stages": [
+      "script",
+      "copy",
+      "visual",
+      "account"
+    ],
+    "kind": "风险提示",
+    "categories": [],
+    "title": "联系方式与站外水印",
+    "check": "规范将用于导流的微信号、手机号、网址、二维码、水印等列为不鼓励的行为。",
+    "advice": "检查引导语、主页和评论上下文，不能凭出现应用图标就判限流。",
+    "source": "red",
+    "section": "3.2",
+    "excerpt": "发布导流到其他平台的联系方式"
+  },
+  {
+    "id": "RH05",
+    "scope": "xhs",
+    "stages": [
+      "account"
+    ],
+    "kind": "禁止",
+    "categories": [],
+    "title": "恶意注册、机器发布和刷量",
+    "check": "禁止恶意注册、非正常模式的批量、高频、机器发布笔记及脚本和人刷伪造数据等作弊行为。规则没有给统一的每日安全条数。",
+    "advice": "核对实际发帖记录，区别正常平台功能与异常操作。",
+    "source": "red",
+    "section": "4.4.1、4.4.3、4.4.4",
+    "excerpt": "批量发布、高频发布、机器发布"
+  },
+  {
+    "id": "RH06",
+    "scope": "xhs",
+    "stages": [
+      "account"
+    ],
+    "kind": "限制推荐",
+    "categories": [
+      "ai"
+    ],
+    "title": "托管账号模拟真人",
+    "check": "托管代写、代发、模拟真人互动可能受警告或限制分发。全托管等严重情况可封禁。",
+    "advice": "核对代运营行为，不能把人审稿件使用 AI 辅助直接判成账号托管。",
+    "source": "rxai",
+    "section": "公告转载第 1、2 项",
+    "excerpt": "限制内容分发"
+  },
+  {
+    "id": "RH07",
+    "scope": "xhs",
+    "stages": [
+      "script",
+      "declaration"
+    ],
+    "kind": "倡导",
+    "categories": [
+      "ai"
+    ],
+    "title": "说明 AI 参与方式",
+    "check": "社区公约建议明确说明 AI 生成、润色、优化等参与情况。实际发布生成合成内容还要执行标识规定。",
+    "advice": "区分辅助与成片生成，可在简介写清“本人测试，AI 配音”等真实分工。",
+    "source": "rreal",
+    "section": "真诚分享·主动标明使用 AI 辅助工具"
+  },
+  {
+    "id": "RH08",
+    "scope": "xhs",
+    "stages": [
+      "topic",
+      "script",
+      "visual"
+    ],
+    "kind": "治理案例",
+    "categories": [
+      "ai"
+    ],
+    "title": "AI 伪造与洗稿",
+    "check": "媒体转述平台反对 AI 洗稿、教规避审核、冒用他人声脸、捏造社会热点引流。",
+    "advice": "结合原始素材和授权复核，报道不能单独支撑新增强制条件。",
+    "source": "rnew",
+    "section": "8 月规则报道",
+    "excerpt": "捏造新闻事件"
+  },
+  {
+    "id": "RH09",
+    "scope": "xhs",
+    "stages": [
+      "topic",
+      "script",
+      "copy"
+    ],
+    "kind": "倡导",
+    "categories": [
+      "health",
+      "finance"
+    ],
+    "title": "真实性与专业意见",
+    "check": "抵制虚假人设、恶意对立和无依据的产品功效。缺乏相关职业资质时避免给个人提供投资、医疗、购房指导。",
+    "advice": "注明评价依据与利益关系，勿编造收入、身份、效果或消费经历。",
+    "source": "rreal",
+    "section": "真诚分享、有序经营"
+  },
+  {
+    "id": "RH10",
+    "scope": "xhs",
+    "stages": [
+      "topic",
+      "script",
+      "visual"
+    ],
+    "kind": "禁止",
+    "categories": [
+      "minors"
+    ],
+    "title": "危害与隐私",
+    "check": "核查侵害未成年人权益、色情、诈骗赌博、侵犯隐私以及攻击性内容。",
+    "advice": "不要展示他人的敏感资料或教唆危险行为。",
+    "source": "red",
+    "section": "2.2 至 2.4、4.1、第五章",
+    "excerpt": "保护未成年人合法权益"
+  },
+  {
+    "id": "RH11",
+    "scope": "xhs",
+    "stages": [
+      "account",
+      "appeal"
+    ],
+    "kind": "处置说明",
+    "categories": [],
+    "title": "限制展示与申诉",
+    "check": "平台可能扣除作弊数据、限制或禁止展示、禁言、封禁。",
+    "advice": "有异议可在应用帮助与客服中选择笔记或账号申诉，附原稿和制作证据。",
+    "source": "red",
+    "section": "第六章",
+    "excerpt": "限制展示范围"
+  },
+  {
+    "id": "RH12",
+    "scope": "xhs",
+    "stages": [
+      "account"
+    ],
+    "kind": "禁止",
+    "categories": [],
+    "title": "未经授权的软件接入",
+    "check": "不得通过非平台开发、授权、许可的第三方软件、插件、系统登录或使用平台。",
+    "advice": "先确认该协议是否已生效，再核对接入许可。",
+    "source": "ragr1",
+    "section": "5.3（3）",
+    "excerpt": "非我们开发、授权、许可的第三方软件"
+  },
+  {
+    "id": "RH13",
+    "scope": "xhs",
+    "stages": [
+      "script",
+      "declaration"
+    ],
+    "kind": "必须",
+    "categories": [
+      "ai"
+    ],
+    "title": "非真实内容标识",
+    "check": "不得将合成内容谎称真实或恶意处理 AI 标识，应显著标识相关非真实信息。",
+    "advice": "公开说明生成部分，保留原始标识。",
+    "source": "ragr1",
+    "section": "5.2",
+    "excerpt": "将合成内容谎称为真实内容"
+  },
+  {
+    "id": "EXP03",
+    "scope": "xhs",
+    "stages": [
+      "experience"
+    ],
+    "kind": "经验",
+    "categories": [],
+    "title": "重复画面与应用图标",
+    "check": "作者报告收到搬运或重复素材提示。关于手机图标触发限流的判断未获平台证实。",
+    "advice": "检查素材来源和多条重复程度，不建立工具名黑名单。",
+    "source": "ared",
+    "section": "生财个案·违规与限流"
+  }
+]

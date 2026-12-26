@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>自媒体运营手册 · 搜索与查阅</title>
+<style>
+:root{--paper:#fffefa;--ink:#1d2c32;--note:#51656a;--sea:#096550;--edge:#d5dfda;--wash:#ecf5ee}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:#f3f2ea;font:16px/1.85 "Microsoft YaHei UI","PingFang SC",sans-serif}
+.wrap{max-width:1350px;margin:auto;display:grid;grid-template-columns:288px minmax(0,1fr)}
+nav{position:sticky;top:0;height:100vh;overflow:auto;padding:36px 20px 40px 22px}
+nav strong{font:700 24px/1.5 "Songti SC","SimSun",serif;letter-spacing:.035em}
+nav small,.date{display:block;color:var(--sea);font-size:13px;font-weight:600;letter-spacing:.025em;font-variant-numeric:tabular-nums}
+nav small{margin:4px 0 24px}
+nav h3{color:var(--note);font-size:13px;margin:21px 0 4px;border-top:1px solid #c6d3cd;padding-top:14px}
+nav a{display:block;line-height:1.55;text-decoration:none;font-size:14px;padding:6px 7px;border-radius:5px;color:var(--ink)}
+nav a:hover,nav a:focus{background:#dbe7dd}
+nav b{margin-left:4px;font-size:12px;color:var(--sea);white-space:nowrap}
+nav #find-link{display:flex;justify-content:space-between;align-items:center;background:#e1eee6;color:#085944;font-weight:700;padding:9px 12px;margin-bottom:5px}
+kbd{font:14px/1.5 inherit;background:#fffefa;border:1px solid #cbdad1;padding:0 7px;border-radius:4px}
+main{background:var(--paper);border-inline:1px solid var(--edge);min-width:0}
+article{padding:48px clamp(24px,4vw,66px) 33px;border-bottom:5px solid #e5e9e2;overflow-wrap:anywhere}
+article:target{box-shadow:inset 4px 0 var(--sea)}
+#find{padding:32px clamp(24px,4vw,60px) 26px;background:linear-gradient(130deg,#e7f2ea,#f6f6ed);border-bottom:1px solid #cddcd2}
+#find .summary,.query-line,.sample-queries,.hit-label{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+#find .summary{justify-content:space-between;margin-bottom:15px}
+#find h2{font-size:25px;margin:0;color:#123f36;letter-spacing:.02em}
+#find small,#count{font-size:13px;color:var(--note)}
+.query-line{background:white;border:1px solid #92b9a9;padding:6px 7px 6px 15px;flex-wrap:nowrap;border-radius:9px;box-shadow:0 3px 8px #21453908}
+.query-line:focus-within{outline:2px solid #348b73;outline-offset:1px}
+.query-line svg{width:20px;flex:none;stroke:#356b5a;fill:none;stroke-width:1.8}
+#find input,#find select,#find button{font:inherit;color:var(--ink);border-radius:6px;min-width:0}
+#find input{background:transparent;flex:1;width:100%;padding:5px;border:none;outline:0}
+#find select,#find button{cursor:pointer;border:1px solid #bbd1c5;padding:6px 10px;font-size:14px}
+#find button{background:#fffefa;color:#145e49}
+#find button:hover{background:var(--wash);border-color:var(--sea)}
+#find .go{background:#096550;border-color:#096550;color:white;min-width:70px;font-weight:bold}
+#find .go:hover{background:#004831}
+#find .filters{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin:12px 0}
+#find select{width:100%;background:#ffffffc9;line-height:1.5;height:39px}
+#find select:focus-visible,#find button:focus-visible{outline:2px solid var(--sea);outline-offset:2px}
+#find select.active{background:#d5ebdf;color:#004a38;border-color:#438570;font-weight:600}
+#find .sample-queries{gap:6px;font-size:13px}
+#find .sample-queries button{font-size:13px;padding:2px 9px;border:1px solid #cbdcd0;background:transparent}
+#find .sample-queries button:hover{background:#fff}
+#count{margin:14px 0 0}
+#results{display:grid;gap:10px}
+#results:not(:empty){margin-top:12px}
+.hit{background:var(--paper);border:1px solid #cbdbd1;border-radius:9px;padding:16px 20px}
+.hit-label{font-size:12px;color:var(--note);gap:6px 12px;line-height:1.6}
+.hit-label b{padding:1px 7px;background:#e4f1e9;color:#116049;border-radius:4px}
+.hit[data-kind="个人案例"] .hit-label b{background:#fff0d5;color:#884812}
+.hit[data-kind="生财复盘"] .hit-label b{background:#e5f0f8;color:#244f74}
+.hit h3{margin:6px 0 2px;line-height:1.6;font-size:17px}
+.hit h3 a{color:#153e36;text-decoration:none}
+.hit h3 a:hover{text-decoration:underline}
+.hit p{font-size:14px;line-height:1.7;margin:6px 0;color:#3b4e54;overflow-wrap:anywhere}
+.hit summary,.hit a{color:var(--sea);cursor:pointer;font-size:14px}
+.hit h3 a{font-size:inherit}
+.hit details a{display:block;padding-left:12px}
+.hit .section-link{font-weight:600}
+mark{color:#584211;background:#fbe7a9;border-radius:2px;padding:0 .08em}
+article :is(h1,h2)[id]{scroll-margin-top:28px}
+article :is(h1,h2):target{border-left:4px solid var(--sea);padding:8px 14px;background:var(--wash);outline:none}
+#back-search{position:fixed;right:24px;bottom:22px;padding:8px 16px;color:#fff;background:#095b49;box-shadow:0 3px 14px #1d342c2c;text-decoration:none;border-radius:20px;font-size:14px;z-index:1}
+#browse{padding:20px clamp(24px,4vw,66px) 30px;border-bottom:5px solid #e5e9e2}
+#browse h2{margin:0 0 10px}
+#browse summary{cursor:pointer;padding:9px 0;font-weight:600;color:var(--sea)}
+#browse details{border-top:1px solid var(--edge)}
+#browse small{font-size:13px;white-space:nowrap;color:var(--note)}
+#browse li{margin:7px 0}
+@media print{#browse{display:none}}
+.tags{color:var(--note);font-size:13px;line-height:1.8;margin:4px 0 14px}
+h1,h2,h3{line-height:1.45;text-wrap:pretty}
+h1{font-size:29px;margin:0 0 14px;letter-spacing:.015em}
+h2{font-size:21px;margin:32px 0 12px}
+h3{font-size:17px}
+h1+p{font-size:17px;line-height:1.9}
+p{margin:11px 0 15px}
+ul,ol{padding-inline-start:1.5em}
+li{margin:6px 0}
+blockquote{margin:19px 0;background:var(--wash);border-left:3px solid var(--sea);padding:12px 20px}
+blockquote p{margin:4px 0}
+a{color:var(--sea);text-underline-offset:4px;text-decoration-thickness:1px}
+a[href^="https:"]::after{content:" ↗";font-size:.85em}
+a[data-state]::after{content:" 【" attr(data-state) "】";color:#8b4513;font-weight:700}
+.notice{color:#783d10;background:#fff0da;padding:8px 12px;font-weight:600}
+a:focus-visible{outline:2px solid var(--sea);outline-offset:2px}
+table{width:100%;border-collapse:collapse;font-size:14px;line-height:1.7;margin:15px 0 20px;font-variant-numeric:tabular-nums}
+th,td{padding:10px;text-align:left;vertical-align:top;border-bottom:1px solid var(--edge)}
+th{background:var(--wash);color:#21493e}
+td:first-child{font-weight:600;min-width:5em}
+table tr>*:nth-child(3):nth-last-child(3),table tr>*:nth-child(4):nth-last-child(2){min-width:7em}
+code{font-size:.93em;color:#395b50}
+footer{font-size:13px;margin:24px 0 0;text-align:right}
+@media(max-width:1150px){#find .filters{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:950px){.wrap{grid-template-columns:210px minmax(0,1fr)}nav{padding:22px 14px}nav a{padding-block:4px}article{padding:26px 20px}#find{padding:22px}}
+@media print{#find,#back-search{display:none}article :is(h1,h2):target{padding:0;border:none;background:transparent}#intro{break-before:auto}}
+@media print{nav,footer{display:none}.wrap{display:block}main,article{border:none}body{font-size:11pt;background:white}article{padding:0;break-before:page}article:first-child{break-before:auto}h2,h3{break-after:avoid}tr,blockquote{break-inside:avoid}article:target{box-shadow:none}table{font-size:9pt}}
+</style>
+</head>
+<body id="top">
+<div class="wrap">
+<nav aria-label="手册目录">
+<strong>自媒体运营手册</strong>
+<small>选题　/　写稿　/　发布　/　复盘</small>
+<!--NAV-->
+</nav>
+<main>
+<section id="find" aria-label="检索手册">
+  <div class="summary"><h2>查运营手册</h2><small id="size">本地离线查阅</small></div>
+  <form id="search-form" role="search" autocomplete="off">
+    <div class="query-line">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5"/></svg>
+      <input type="search" id="query" aria-label="问题、关键词或篇号" placeholder="输入问题、关键词或篇号，如「抖音没流量」">
+      <button class="go" type="submit">搜索</button>
+      <button type="reset">清空</button>
+    </div>
+    <div class="filters">
+      <select id="platform" aria-label="平台"><option value="">全部平台</option></select>
+      <select id="stage" aria-label="创作环节"><option value="">全部环节</option></select>
+      <select id="kind" aria-label="资料类型"><option value="">全部类型</option></select>
+      <select id="topic" aria-label="主题"><option value="">全部主题</option></select>
+      <select id="month" aria-label="生财原帖月份"><option value="">生财原帖月份</option></select>
+    </div>
+  </form>
+  <div class="sample-queries"><small>试试</small>
+    <button type="button">抖音没流量</button>
+    <button type="button">小红书没放链接也被判推广</button>
+    <button type="button">AI 配音怎么声明</button>
+  </div>
+  <p id="count" role="status" aria-live="polite">只查在用篇目。待生效与历史记录请看附录。</p>
+  <div id="results"></div>
+  <noscript>关闭脚本时可用分类目录和 Ctrl+F 查找原文。</noscript>
+</section>
+<!--PAGES-->
+</main>
+</div>
+<a id="back-search" href="#find" hidden>↑ 返回搜索结果</a>
+<script type="application/json" id="search-data"><!--SEARCH-DATA--></script>
+<script>
+/*SEARCH-CODE*/
+</script>
+</body>
+</html>

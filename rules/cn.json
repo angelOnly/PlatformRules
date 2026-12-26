@@ -1,0 +1,129 @@
+[
+  {
+    "id": "CN01",
+    "scope": "cn",
+    "stages": [
+      "declaration"
+    ],
+    "kind": "必须",
+    "categories": [],
+    "title": "短视频发布标签",
+    "check": "按实际内容从虚构演绎、AI 生成、营销、转载、个人观点、无需标注中选一项。真实生活记录可选无需标注。",
+    "advice": "先核对成片。多项并存且页面只可单选时请对照该平台指引确认，其他独立声明仍需填写。",
+    "source": "govmay",
+    "section": "三项工作第一、二项",
+    "excerpt": "发布者必须从“必选标签”中选择一项"
+  },
+  {
+    "id": "CN02",
+    "scope": "cn",
+    "stages": [
+      "script",
+      "visual",
+      "declaration"
+    ],
+    "kind": "必须",
+    "categories": [
+      "ai"
+    ],
+    "title": "生成合成内容标识",
+    "check": "发布 AI 生成合成内容要主动声明并使用平台标识功能，禁止恶意删除、篡改、伪造或隐匿标识。",
+    "advice": "分别询问成片文本、配音、画面及合成场景。讲解 AI 产品不说明成片由 AI 生成。",
+    "source": "cac",
+    "section": "第十条",
+    "excerpt": "应当主动声明并使用服务提供者提供的标识功能进行标识"
+  },
+  {
+    "id": "CN03",
+    "scope": "cn",
+    "stages": [
+      "topic",
+      "script",
+      "copy"
+    ],
+    "kind": "必须",
+    "categories": [
+      "news"
+    ],
+    "title": "公共事件需有可追溯信源",
+    "check": "自媒体发布国内外时事、公共政策、社会事件要准确标明来源。无法仅凭口播没读网址认定整片漏标。",
+    "advice": "核对原始通告、发布主体、日期和出处，可在画面或简介清楚标注。普通工具评测不直接套涉时政规则。",
+    "source": "govsrc",
+    "section": "通报第 1、2 例",
+    "excerpt": "未标注国内外时事、公共政策、社会事件的信息来源"
+  },
+  {
+    "id": "CN04",
+    "scope": "cn",
+    "stages": [
+      "script",
+      "copy"
+    ],
+    "kind": "治理案例",
+    "categories": [
+      "news"
+    ],
+    "title": "含糊信源与断章取义",
+    "check": "用“网传”“外媒消息”代替涉时事原始来源，片面拼凑旧影像并配刺激性标题，有处置先例。",
+    "advice": "注明出处和事件时间，区分资料画面与当下现场。仅引用这些词来纠错时保留上下文。",
+    "source": "julsrc",
+    "section": "通报第 2、3 例",
+    "excerpt": "网民难以辨别信息真实性"
+  },
+  {
+    "id": "CN05",
+    "scope": "cn",
+    "stages": [
+      "topic",
+      "script",
+      "copy",
+      "visual"
+    ],
+    "kind": "治理案例",
+    "categories": [
+      "ai",
+      "marketing"
+    ],
+    "title": "冒用名人声音或形象",
+    "check": "利用 AI 冒充公众人物，以第一人称带货、编造经历或诱导关注有处置先例。",
+    "advice": "核实肖像声音授权和叙述身份。报道他人观点需标明来源，不擅自模拟背书。",
+    "source": "nov",
+    "section": "通报第 1、3 例",
+    "excerpt": "未经授权假冒仿冒公众人物带货"
+  },
+  {
+    "id": "CN06",
+    "scope": "cn",
+    "stages": [
+      "topic",
+      "script",
+      "copy",
+      "visual"
+    ],
+    "kind": "治理案例",
+    "categories": [],
+    "title": "虚假人设与摆拍",
+    "check": "假冒弱势群体、虚构职业资质或冲突剧情博同情、引战、带货，已有账号被处置。",
+    "advice": "区分真实记录、假设举例和戏剧演绎。用虚构示例讲知识时给出清楚提示。",
+    "source": "dec",
+    "section": "专项行动及典型案例",
+    "excerpt": "虚构职业资质"
+  },
+  {
+    "id": "CN07",
+    "scope": "cn",
+    "stages": [
+      "topic",
+      "script",
+      "declaration"
+    ],
+    "kind": "必须",
+    "categories": [],
+    "title": "虚构演绎声明",
+    "check": "剧情摆拍、表演的情节误导观众当成真实事件时，应核实演绎标注并消除误导。",
+    "advice": "口头类比、算例与实拍演绎要分开判断。不要凭“假设”二字就要求全片标成剧情。",
+    "source": "govsrc",
+    "section": "通报第 4 例",
+    "excerpt": "未标注虚构演绎标签"
+  }
+]

@@ -1,0 +1,3273 @@
+{
+  "checks": {
+    "all": [
+      "CN01",
+      "CN02",
+      "CN03",
+      "CN04",
+      "CN05",
+      "CN06",
+      "CN07",
+      "DY01",
+      "DY02",
+      "DY03",
+      "DY04",
+      "DY05",
+      "DY06",
+      "DY07",
+      "DY08",
+      "DY09",
+      "DY10",
+      "DY11",
+      "DY12",
+      "DY13",
+      "WX01",
+      "WX02",
+      "WX03",
+      "WX04",
+      "WX05",
+      "WX06",
+      "WX07",
+      "WX08",
+      "WX09",
+      "WX10",
+      "WX11",
+      "WX12",
+      "WX13",
+      "WX14",
+      "WX15",
+      "WX16",
+      "RH01",
+      "RH02",
+      "RH03",
+      "RH04",
+      "RH05",
+      "RH06",
+      "RH07",
+      "RH08",
+      "RH09",
+      "RH10",
+      "RH11",
+      "BI01",
+      "BI02",
+      "BI03",
+      "BI04",
+      "BI05",
+      "BI06",
+      "BI07",
+      "BI08",
+      "BI09",
+      "BI10",
+      "BI11",
+      "BI12",
+      "BI13",
+      "BI14",
+      "BI15",
+      "BI16",
+      "YT01",
+      "YT02",
+      "YT03",
+      "YT04",
+      "YT05",
+      "YT06",
+      "YT07",
+      "YT08",
+      "YT09",
+      "YT10",
+      "YT11",
+      "YT12",
+      "YT13",
+      "X01",
+      "X02",
+      "X03",
+      "X04",
+      "X05",
+      "X06",
+      "X07",
+      "X08",
+      "X09",
+      "X10",
+      "X11",
+      "X12",
+      "X13",
+      "X14"
+    ],
+    "pre_publish": [
+      "CN01",
+      "CN02",
+      "CN03",
+      "CN04",
+      "CN05",
+      "CN06",
+      "CN07",
+      "DY01",
+      "DY02",
+      "DY03",
+      "DY04",
+      "DY05",
+      "DY06",
+      "DY07",
+      "DY08",
+      "DY09",
+      "DY10",
+      "DY11",
+      "DY12",
+      "WX01",
+      "WX02",
+      "WX03",
+      "WX04",
+      "WX05",
+      "WX06",
+      "WX07",
+      "WX08",
+      "WX09",
+      "WX10",
+      "WX11",
+      "WX12",
+      "WX14",
+      "WX15",
+      "WX16",
+      "RH01",
+      "RH02",
+      "RH03",
+      "RH04",
+      "RH05",
+      "RH06",
+      "RH07",
+      "RH08",
+      "RH09",
+      "RH10",
+      "RH11",
+      "BI01",
+      "BI02",
+      "BI03",
+      "BI04",
+      "BI05",
+      "BI06",
+      "BI07",
+      "BI08",
+      "BI09",
+      "BI10",
+      "BI11",
+      "BI12",
+      "BI14",
+      "BI15",
+      "BI16",
+      "YT01",
+      "YT02",
+      "YT03",
+      "YT04",
+      "YT05",
+      "YT06",
+      "YT07",
+      "YT08",
+      "YT09",
+      "YT10",
+      "YT11",
+      "YT12",
+      "X01",
+      "X02",
+      "X03",
+      "X04",
+      "X05",
+      "X06",
+      "X07",
+      "X08",
+      "X09",
+      "X10",
+      "X11",
+      "X12",
+      "X14"
+    ],
+    "script": [
+      "CN02",
+      "CN03",
+      "CN04",
+      "CN05",
+      "CN06",
+      "CN07",
+      "DY01",
+      "DY02",
+      "DY03",
+      "DY04",
+      "DY05",
+      "DY06",
+      "DY07",
+      "DY08",
+      "DY09",
+      "DY11",
+      "WX01",
+      "WX02",
+      "WX04",
+      "WX06",
+      "WX07",
+      "WX08",
+      "WX09",
+      "WX14",
+      "WX15",
+      "WX16",
+      "RH01",
+      "RH02",
+      "RH03",
+      "RH04",
+      "RH07",
+      "RH08",
+      "RH09",
+      "RH10",
+      "BI01",
+      "BI02",
+      "BI08",
+      "BI09",
+      "BI12",
+      "BI14",
+      "BI15",
+      "BI16",
+      "YT01",
+      "YT03",
+      "YT04",
+      "YT05",
+      "YT06",
+      "YT09",
+      "YT10",
+      "X04",
+      "X05",
+      "X06",
+      "X08",
+      "X14"
+    ],
+    "copy": [
+      "CN03",
+      "CN04",
+      "CN05",
+      "CN06",
+      "DY01",
+      "DY02",
+      "DY04",
+      "DY05",
+      "DY06",
+      "DY07",
+      "WX01",
+      "WX02",
+      "WX03",
+      "WX06",
+      "WX07",
+      "WX08",
+      "WX09",
+      "WX15",
+      "RH01",
+      "RH02",
+      "RH03",
+      "RH04",
+      "RH09",
+      "BI02",
+      "BI03",
+      "BI07",
+      "BI10",
+      "BI14",
+      "YT01",
+      "YT04",
+      "YT05",
+      "YT11",
+      "X02",
+      "X03",
+      "X04",
+      "X06",
+      "X09",
+      "X14"
+    ],
+    "experience": [
+      "EXP01",
+      "EXP02",
+      "EXP03",
+      "EXP04"
+    ],
+    "declaration": [
+      "CN01",
+      "CN02",
+      "CN07",
+      "DY09",
+      "WX11",
+      "WX12",
+      "RH07",
+      "BI06",
+      "BI08",
+      "BI09",
+      "BI10",
+      "BI11",
+      "YT09",
+      "YT10",
+      "YT11",
+      "YT12",
+      "X09",
+      "X10",
+      "X11"
+    ],
+    "short": [
+      "X05",
+      "X10",
+      "X11",
+      "X01",
+      "X02",
+      "X03",
+      "X04",
+      "X06",
+      "X07",
+      "X08",
+      "X09",
+      "X12",
+      "X14"
+    ],
+    "example": [
+      "CN02",
+      "CN05",
+      "DY05",
+      "DY09",
+      "RH07",
+      "RH08",
+      "CN03",
+      "CN04",
+      "CN06",
+      "CN07",
+      "DY01",
+      "DY02",
+      "DY03",
+      "DY04",
+      "DY06",
+      "DY07",
+      "DY08",
+      "DY11",
+      "WX01",
+      "WX02",
+      "WX04",
+      "WX06",
+      "WX07",
+      "WX08",
+      "WX09",
+      "WX14",
+      "WX15",
+      "WX16",
+      "RH01",
+      "RH02",
+      "RH03",
+      "RH04",
+      "RH09",
+      "RH10"
+    ],
+    "duplicate": [
+      "CN01",
+      "CN02",
+      "CN07",
+      "DY09",
+      "WX11",
+      "WX12"
+    ]
+  },
+  "details": {
+    "BI01": {
+      "version": "2026.12.24-1",
+      "as_of": "2026-12-24",
+      "status": "本版收录",
+      "rule": {
+        "id": "BI01",
+        "scope": "bilibili",
+        "stages": [
+          "topic",
+          "script"
+        ],
+        "kind": "倡导",
+        "categories": [],
+        "title": "真实表达与创新",
+        "check": "鼓励基于真实信息表达观点，杜绝抄袭捏造，尊重不同观点，不引战。",
+        "advice": "用透明的实验过程或独立分析说明结论与不确定性。",
+        "source": "bi",
+        "section": "认真创作、友善交流、拥抱创新",
+        "excerpt": "基于真实的信息表达观点"
+      },
+      "source": {
+        "title": "哔哩哔哩社区公约",
+        "type": "平台原文",
+        "url": "https://member.bilibili.com/studio/convention/?navhide=1",
+        "verified": "2026-12-24",
+        "published": null,
+        "effective": null
+      }
+    },
+    "BI02": {
+      "version": "2026.12.24-1",
+      "as_of": "2026-12-24",
+      "status": "本版收录",
+      "rule": {
+        "id": "BI02",
+        "scope": "bilibili",
+        "stages": [
+          "topic",
+          "script",
+          "copy"
+        ],
+        "kind": "禁止",
+        "categories": [],
+        "title": "违背科学与真实性",
+        "check": "禁止杜撰、拼凑不实谣言、伪装机构和传播违背科学常识的内容。",
+        "advice": "有争议的数字先核实来源、版本和统计口径。证据不足时标为待核实，反驳的例句不可脱离语境。",
+        "source": "bfact",
+        "section": "错误和不实谣言",
+        "excerpt": "禁止发布和散播与事实相悖的"
+      },
+      "source": {
+        "title": "哔哩哔哩·违背科学与真实性",
+        "type": "平台原文",
+        "url": "https://member.bilibili.com/studio/convention/content?index=2-5&navhide=1",
+        "verified": "2026-12-24",
+        "published": null,
+        "effective": null
+      }
+    },
+    "BI03": {
+      "version": "2026.12.24-1",
+      "as_of": "2026-12-24",
+      "status": "本版收录",
+      "rule": {
+        "id": "BI03",
+        "scope": "bilibili",
+        "stages": [
+          "copy",
+          "visual"
+        ],
+        "kind": "限制推荐",
+        "categories": [],
+        "title": "封面标题误导",
+        "check": "标题封面无关、断章取义、刻意隐瞒制造信息差、不可验证的夸张描述或黑屏模糊，可被限制传播。",
+        "advice": "把标题作为独立承诺来对照正文。假设性句子被单独用作标题需要重新判断。",
+        "source": "bil",
+        "section": "第 1 项",
+        "excerpt": "限制内容传播"
+      },
+      "source": {
+        "title": "哔哩哔哩·低质及不良观感",
+        "type": "平台原文",
+        "url": "https://member.bilibili.com/studio/convention/content?index=2-8&navhide=1",
+        "verified": "2026-12-24",
+        "published": null,
+        "effective": null
+      }
+    },
+    "BI04": {
+      "version": "2026.12.24-1",
+      "as_of": "2026-12-24",
+      "status": "本版收录",
+      "rule": {
+        "id": "BI04",
+        "scope": "bilibili",
+        "stages": [
+          "visual"
+        ],
+        "kind": "限制推荐",
+        "categories": [],
+        "title": "低质制作",
+        "check": "多重无关水印、画面受遮挡、声音质量差、音画不同步、无意义重复等可限制传播。",
+        "advice": "对照实际成片抽查相同片段和音轨，单凭文字不下视觉结论。",
+        "source": "bil",
+        "section": "第 2 项",
+        "excerpt": "同样内容片段多次无意义重复"
+      },
+      "source": {
+        "title": "哔哩哔哩·低质及不良观感",
+        "type": "平台原文",
+        "url": "https://member.bilibili.com/studio/convention/content?index=2-8&navhide=1",
+        "verified": "2026-12-24",
+        "published": null,
+        "effective": null
+      }
+    },
+    "BI05": {
+      "version": "2026.12.24-1",
+      "as_of": "2026-12-24",
+      "status": "本版收录",
+      "rule": {
+        "id": "BI05",
+        "scope": "bilibili",
+        "stages": [
+          "visual",
+          "account"
+        ],
+        "kind": "限制推荐",
+        "categories": [],
+        "title": "站内撞车及重复投稿",
+        "check": "与站内作品音画高度重合，或较晚重复上传同一视频，可能限制传播。仅换滤镜、声音、片头、字幕模板通常不够。",
+        "advice": "核查站内原稿与时间，原作者误判可走稿件撞车申诉。跨站发本人原创不自动等于站内撞车。",
+        "source": "bid",
+        "section": "第 1 至 3 项",
+        "excerpt": "重复视频也将会被限制内容传播"
+      },
+      "source": {
+        "title": "哔哩哔哩·撞车及重复投稿",
+        "type": "平台原文",
+        "url": "https://member.bilibili.com/studio/convention/content?index=3-2&navhide=1",
+        "verified": "2026-12-24",
+        "published": null,
+        "effective": null
+      }
+    },
+    "BI06": {
+      "version": "2026.12.24-1",
+      "as_of": "2026-12-24",
+      "status": "本版收录",
+      "rule": {
+        "id": "BI06",
+        "scope": "bilibili",
+        "stages": [
+          "visual",
+          "declaration"
+        ],
+        "kind": "必须",
+        "categories": [],
+        "title": "自制与转载",
+        "check": "须核实原创表达、实际加工和授权。单纯搬运、仅换顺序、纯录播他人作品或仅加无授权翻译字幕不能冒充自制。",
+        "advice": "分开判断投稿类型与版权许可。转载仍需权利依据，填写来源。",
+        "source": "bior",
+        "section": "投稿类型错误",
+        "excerpt": "使用转载内容冒充自制是严重违规行为"
+      },
+      "source": {
+        "title": "哔哩哔哩·投稿类型错误",
+        "type": "平台原文",
+        "url": "https://member.bilibili.com/studio/convention/content?index=3-1&navhide=1",
+        "verified": "2026-12-24",
+        "published": null,
+        "effective": null
+      }
+    },
+    "BI07": {
+      "version": "2026.12.24-1",
+      "as_of": "2026-12-24",
+      "status": "本版收录",
+      "rule": {
+        "id": "BI07",
+        "scope": "bilibili",
+        "stages": [
+          "copy"
+        ],
+        "kind": "禁止",
+        "categories": [],
+        "title": "无关话题",
+        "check": "标签应对应作品涉及的人物、事件、概念或属性，不填无意义和不相关标签。",
+        "advice": "逐一核对话题与视频的关联。无需为凑数添加标签。",
+        "source": "btag",
+        "section": "标签规范",
+        "excerpt": "请不要填写与内容不相关或者无意义的标签内容"
+      },
+      "source": {
+        "title": "哔哩哔哩·标签违规问题",
+        "type": "平台原文",
+        "url": "https://member.bilibili.com/studio/convention/content?index=3-3&navhide=1",
+        "verified": "2026-12-24",
+        "published": null,
+        "effective": null
+      }
+    },
+    "BI08": {
+      "version": "2026.12.24-1",
+      "as_of": "2026-12-24",
+      "status": "本版收录",
+      "rule": {
+        "id": "BI08",
+        "scope": "bilibili",
+        "stages": [
+          "script",
+          "visual",
+          "declaration"
+        ],
+        "kind": "必须",
+        "categories": [
+          "ai"
+        ],
+        "title": "含 AI 生成内容",
+        "check": "成片含 AI 画面、配音、合成音乐或生成特效要主动添加 AI 声明。平台明确主动标识本身不影响流量分发。",
+        "advice": "核对声音和画面。由平台检测后辅助标识的，平台可视误导和不良影响等情况限流。被误标时可提交证明复核。",
+        "source": "bia",
+        "section": "第 5 项",
+        "excerpt": "不影响流量分发"
+      },
+      "source": {
+        "title": "哔哩哔哩·主动添加创作声明",
+        "type": "平台原文",
+        "url": "https://member.bilibili.com/studio/convention/content?index=3-5&navhide=1",
+        "verified": "2026-12-24",
+        "published": null,
+        "effective": null
+      }
+    },
+    "BI09": {
+      "version": "2026.12.24-1",
+      "as_of": "2026-12-24",
+      "status": "本版收录",
+      "rule": {
+        "id": "BI09",
+        "scope": "bilibili",
+        "stages": [
+          "script",
+          "declaration"
+        ],
+        "kind": "必须",
+        "categories": [],
+        "title": "观点和信息来源",
+        "check": "针对时事政治、社会热点或专业问题发表评论时，添加“个人观点，仅供参考”。时事、公共政策、社会事件需交代相关时间、地点或参考信源。",
+        "advice": "把事实、援引、推测和观点分开。若还涉及 AI 等多重声明，核对可选项再决定。",
+        "source": "bia",
+        "section": "第 2、4 项",
+        "excerpt": "个人观点，仅供参考"
+      },
+      "source": {
+        "title": "哔哩哔哩·主动添加创作声明",
+        "type": "平台原文",
+        "url": "https://member.bilibili.com/studio/convention/content?index=3-5&navhide=1",
+        "verified": "2026-12-24",
+        "published": null,
+        "effective": null
+      }
+    },
+    "BI10": {
+      "version": "2026.12.24-1",
+      "as_of": "2026-12-24",
+      "status": "本版收录",
+      "rule": {
+        "id": "BI10",
+        "scope": "bilibili",
+        "stages": [
+          "copy",
+          "declaration"
+        ],
+        "kind": "必须",
+        "categories": [
+          "marketing"
+        ],
+        "title": "购买推荐或链接分享",
+        "check": "含有商品、服务购买推荐或链接分享，核对“内容含营销信息”声明，不能只看是否收钱。",
+        "advice": "检查简介、置顶评论和平台实际提示。仅提及品牌不能推出收了赞助。",
+        "source": "bia",
+        "section": "第 3 项",
+        "excerpt": "内容含营销信息"
+      },
+      "source": {
+        "title": "哔哩哔哩·主动添加创作声明",
+        "type": "平台原文",
+        "url": "https://member.bilibili.com/studio/convention/content?index=3-5&navhide=1",
+        "verified": "2026-12-24",
+        "published": null,
+        "effective": null
+      }
+    },
+    "BI11": {
+      "version": "2026.12.24-1",
+      "as_of": "2026-12-24",
+      "status": "本版收录",
+      "rule": {
+        "id": "BI11",
+        "scope": "bilibili",
+        "stages": [
+          "visual",
+          "declaration"
+        ],
+        "kind": "必须",
+        "categories": [],
+        "title": "虚构演绎",
+        "check": "通过剧本、策划表演的虚构情节短剧等需选择含虚构演绎内容。",
+        "advice": "分辨讲解中的假设类比和伪装为真实事件的表演。",
+        "source": "bia",
+        "section": "第 1 项",
+        "excerpt": "含虚构演绎内容"
+      },
+      "source": {
+        "title": "哔哩哔哩·主动添加创作声明",
+        "type": "平台原文",
+        "url": "https://member.bilibili.com/studio/convention/content?index=3-5&navhide=1",
+        "verified": "2026-12-24",
+        "published": null,
+        "effective": null
+      }
+    },
+    "BI12": {
+      "version": "2026.12.24-1",
+      "as_of": "2026-12-24",
+      "status": "本版收录",
+      "rule": {
+        "id": "BI12",
+        "scope": "bilibili",
+        "stages": [
+          "topic",
+          "script",
+          "visual"
+        ],
+        "kind": "禁止",
+        "categories": [
+          "ai"
+        ],
+        "title": "AI 仿冒、侵权与造假",
+        "check": "严禁 AI 假新闻、伪造官方身份及未经许可仿冒他人形象、声音、作品等侵权行为。",
+        "advice": "检查授权，不拿虚构画面冒充现场。",
+        "source": "bianti",
+        "section": "虚假信息与侵权内容治理",
+        "excerpt": "禁止未经授权使用AI技术复制"
+      },
+      "source": {
+        "title": "哔哩哔哩关于整治 AI 技术滥用的公告",
+        "type": "平台原文",
+        "url": "https://www.bilibili.com/opus/1065945930120822784",
+        "verified": "2026-12-24",
+        "published": "2025-05-12",
+        "effective": null
+      }
+    },
+    "BI13": {
+      "version": "2026.12.24-1",
+      "as_of": "2026-12-24",
+      "status": "本版收录",
+      "rule": {
+        "id": "BI13",
+        "scope": "bilibili",
+        "stages": [
+          "appeal"
+        ],
+        "kind": "处置说明",
+        "categories": [],
+        "title": "处置与取证",
+        "check": "限制传播、删除下线、提醒标识等后果不同。被删除的内容平台仅保留 15 天，此为留存时间。",
+        "advice": "及时保存证据，核实原因后再改，勿原样重发。不能把留存期写成申诉时限。",
+        "source": "bipen",
+        "section": "第 1、2 项",
+        "excerpt": "只保留15天"
+      },
+      "source": {
+        "title": "哔哩哔哩·违规行为处置",
+        "type": "平台原文",
+        "url": "https://member.bilibili.com/studio/convention/content?index=1-2&navhide=1",
+        "verified": "2026-12-24",
+        "published": null,
+        "effective": null
+      }
+    },
+    "BI14": {
+      "version": "2026.12.24-1",
+      "as_of": "2026-12-24",
+      "status": "本版收录",
+      "rule": {
+        "id": "BI14",
+        "scope": "bilibili",
+        "stages": [
+          "topic",
+          "script",
+          "copy"
+        ],
+        "kind": "禁止",
+        "categories": [
+          "technology",
+          "news"
+        ],
+        "title": "比较口径和因果关系",
+        "check": "将局部结果当总体、乱赋因果、曲解科学原理、虚构权威或写错重要数据与时间等，可能被限制传播。",
+        "advice": "核对版本、样本、指标和分母。两种评分方法的差值不能当成两家模型的成绩差。未查到依据不等于已证伪。",
+        "source": "bfact",
+        "section": "第 1 项（4）（6）（10）（11）",
+        "excerpt": "乱赋因果、以偏概全"
+      },
+      "source": {
+        "title": "哔哩哔哩·违背科学与真实性",
+        "type": "平台原文",
+        "url": "https://member.bilibili.com/studio/convention/content?index=2-5&navhide=1",
+        "verified": "2026-12-24",
+        "published": null,
+        "effective": null
+      }
+    },
+    "BI15": {
+      "version": "2026.12.24-1",
+      "as_of": "2026-12-24",
+      "status": "本版收录",
+      "rule": {
+        "id": "BI15",
+        "scope": "bilibili",
+        "stages": [
+          "topic",
+          "script"
+        ],
+        "kind": "必须",
+        "categories": [
+          "news",
+          "finance",
+          "health"
+        ],
+        "title": "专业领域资质",
+        "check": "涉及财经、医疗、司法、教育等专业内容时需核对认证，管理范围包括司法执法案件解读、法条解读等。",
+        "advice": "区分报道引用和专业解释。若实质解读法条或案件，核实账号对应资质。只有稿件时标待确认。",
+        "source": "bfact",
+        "section": "第 2 项（2）",
+        "excerpt": "司法执法案件解读、法条解读"
+      },
+      "source": {
+        "title": "哔哩哔哩·违背科学与真实性",
+        "type": "平台原文",
+        "url": "https://member.bilibili.com/studio/convention/content?index=2-5&navhide=1",
+        "verified": "2026-12-24",
+        "published": null,
+        "effective": null
+      }
+    },
+    "BI16": {
+      "version": "2026.12.24-1",
+      "as_of": "2026-12-24",
+      "status": "本版收录",
+      "rule": {
+        "id": "BI16",
+        "scope": "bilibili",
+        "stages": [
+          "topic",
+          "script"
+        ],
+        "kind": "必须",
+        "categories": [
+          "news"
+        ],
+        "title": "互联网新闻信息服务许可",
+        "check": "对提供互联网新闻信息采编发布、转载、传播平台服务有许可范围要求，涉及社会公共事务及社会突发事件等。",
+        "advice": "先核实内容性质、提供的服务和许可范围，不能一看到新闻来源就认定未持证。",
+        "source": "bfact",
+        "section": "第 2 项（1）",
+        "excerpt": "应当取得互联网新闻信息服务许可"
+      },
+      "source": {
+        "title": "哔哩哔哩·违背科学与真实性",
+        "type": "平台原文",
+        "url": "https://member.bilibili.com/studio/convention/content?index=2-5&navhide=1",
+        "verified": "2026-12-24",
+        "published": null,
+        "effective": null
+      }
+    },
+    "CN01": {
+      "version": "2026.12.24-1",
+      "as_of": "2026-12-24",
+      "status": "本版收录",
+      "rule": {
+        "id": "CN01",
+        "scope": "cn",
+        "stages": [
+          "declaration"
+        ],
+        "kind": "必须",
+        "categories": [],
+        "title": "短视频发布标签",
+        "check": "按实际内容从虚构演绎、AI 生成、营销、转载、个人观点、无需标注中选一项。真实生活记录可选无需标注。",
+        "advice": "先核对成片。多项并存且页面只可单选时请对照该平台指引确认，其他独立声明仍需填写。",
+        "source": "govmay",
+        "section": "三项工作第一、二项",
+        "excerpt": "发布者必须从“必选标签”中选择一项"
+      },
+      "source": {
+        "title": "中央网信办·规范短视频内容标注",
+        "type": "监管文件",
+        "url": "https://www.cac.gov.cn/2026-05/12/c_1780328273038196.htm",
+        "verified": "2026-12-24",
+        "published": "2026-05-12",
+        "effective": null
+      }
+    },
+    "CN02": {
+      "version": "2026.12.24-1",
+      "as_of": "2026-12-24",
+      "status": "本版收录",
+      "rule": {
+        "id": "CN02",
+        "scope": "cn",
+        "stages": [
+          "script",
+          "visual",
+          "declaration"
+        ],
+        "kind": "必须",
+        "categories": [
+          "ai"
+        ],
+        "title": "生成合成内容标识",
+        "check": "发布 AI 生成合成内容要主动声明并使用平台标识功能，禁止恶意删除、篡改、伪造或隐匿标识。",
+        "advice": "分别询问成片文本、配音、画面及合成场景。讲解 AI 产品不说明成片由 AI 生成。",
+        "source": "cac",
+        "section": "第十条",
+        "excerpt": "应当主动声明并使用服务提供者提供的标识功能进行标识"
+      },
+      "source": {
+        "title": "人工智能生成合成内容标识办法",
+        "type": "监管文件",
+        "url": "https://www.cac.gov.cn/2025-03/14/c_1743654684782215.htm",
+        "verified": "2026-12-24",
+        "published": "2025-03-14",
+        "effective": "2025-09-01"
+      }
+    },
+    "CN03": {
+      "version": "2026.12.24-1",
+      "as_of": "2026-12-24",
+      "status": "本版收录",
+      "rule": {
+        "id": "CN03",
+        "scope": "cn",
+        "stages": [
+          "topic",
+          "script",
+          "copy"
+        ],
+        "kind": "必须",
+        "categories": [
+          "news"
+        ],
+        "title": "公共事件需有可追溯信源",
+        "check": "自媒体发布国内外时事、公共政策、社会事件要准确标明来源。无法仅凭口播没读网址认定整片漏标。",
+        "advice": "核对原始通告、发布主体、日期和出处，可在画面或简介清楚标注。普通工具评测不直接套涉时政规则。",
+        "source": "govsrc",
+        "section": "通报第 1、2 例",
+        "excerpt": "未标注国内外时事、公共政策、社会事件的信息来源"
+      },
+      "source": {
+        "title": "网信部门·时事、公共政策及社会事件信源案例",
+        "type": "监管通报",
+        "url": "https://www.cac.gov.cn/2026-05/03/c_1779492291101867.htm",
+        "verified": "2026-12-24",
+        "published": "2026-05-03",
+        "effective": null
+      }
+    },
+    "CN04": {
+      "version": "2026.12.24-1",
+      "as_of": "2026-12-24",
+      "status": "本版收录",
+      "rule": {
+        "id": "CN04",
+        "scope": "cn",
+        "stages": [
+          "script",
+          "copy"
+        ],
+        "kind": "治理案例",
+        "categories": [
+          "news"
+        ],
+        "title": "含糊信源与断章取义",
+        "check": "用“网传”“外媒消息”代替涉时事原始来源，片面拼凑旧影像并配刺激性标题，有处置先例。",
+        "advice": "注明出处和事件时间，区分资料画面与当下现场。仅引用这些词来纠错时保留上下文。",
+        "source": "julsrc",
+        "section": "通报第 2、3 例",
+        "excerpt": "网民难以辨别信息真实性"
+      },
+      "source": {
+        "title": "网信部门·自媒体信息来源标注案例",
+        "type": "监管通报",
+        "url": "https://www.cac.gov.cn/2026-07/27/c_1786897886145841.htm",
+        "verified": "2026-12-24",
+        "published": "2026-07-27",
+        "effective": null
+      }
+    },
+    "CN05": {
+      "version": "2026.12.24-1",
+      "as_of": "2026-12-24",
+      "status": "本版收录",
+      "rule": {
+        "id": "CN05",
+        "scope": "cn",
+        "stages": [
+          "topic",
+          "script",
+          "copy",
+          "visual"
+        ],
+        "kind": "治理案例",
+        "categories": [
+          "ai",
+          "marketing"
+        ],
+        "title": "冒用名人声音或形象",
+        "check": "利用 AI 冒充公众人物，以第一人称带货、编造经历或诱导关注有处置先例。",
+        "advice": "核实肖像声音授权和叙述身份。报道他人观点需标明来源，不擅自模拟背书。",
+        "source": "nov",
+        "section": "通报第 1、3 例",
+        "excerpt": "未经授权假冒仿冒公众人物带货"
+      },
+      "source": {
+        "title": "网信部门·AI 仿冒公众人物案例",
+        "type": "监管通报",
+        "url": "https://www.cac.gov.cn/2026-11/06/c_1795720746219974.htm",
+        "verified": "2026-12-24",
+        "published": "2026-11-06",
+        "effective": null
+      }
+    },
+    "CN06": {
+      "version": "2026.12.24-1",
+      "as_of": "2026-12-24",
+      "status": "本版收录",
+      "rule": {
+        "id": "CN06",
+        "scope": "cn",
+        "stages": [
+          "topic",
+          "script",
+          "copy",
+          "visual"
+        ],
+        "kind": "治理案例",
+        "categories": [],
+        "title": "虚假人设与摆拍",
+        "check": "假冒弱势群体、虚构职业资质或冲突剧情博同情、引战、带货，已有账号被处置。",
+        "advice": "区分真实记录、假设举例和戏剧演绎。用虚构示例讲知识时给出清楚提示。",
+        "source": "dec",
+        "section": "专项行动及典型案例",
+        "excerpt": "虚构职业资质"
+      },
+      "source": {
+        "title": "网信部门·短视频虚假人设案例",
+        "type": "监管通报",
+        "url": "https://www.cac.gov.cn/2026-12/22/c_1799610864709197.htm",
+        "verified": "2026-12-24",
+        "published": "2026-12-22",
+        "effective": null
+      }
+    },
+    "CN07": {
+      "version": "2026.12.24-1",
+      "as_of": "2026-12-24",
+      "status": "本版收录",
+      "rule": {
+        "id": "CN07",
+        "scope": "cn",
+        "stages": [
+          "topic",
+          "script",
+          "declaration"
+        ],
+        "kind": "必须",
+        "categories": [],
+        "title": "虚构演绎声明",
+        "check": "剧情摆拍、表演的情节误导观众当成真实事件时，应核实演绎标注并消除误导。",
+        "advice": "口头类比、算例与实拍演绎要分开判断。不要凭“假设”二字就要求全片标成剧情。",
+        "source": "govsrc",
+        "section": "通报第 4 例",
+        "excerpt": "未标注虚构演绎标签"
+      },
+      "source": {
+        "title": "网信部门·时事、公共政策及社会事件信源案例",
+        "type": "监管通报",
+        "url": "https://www.cac.gov.cn/2026-05/03/c_1779492291101867.htm",
+        "verified": "2026-12-24",
+        "published": "2026-05-03",
+        "effective": null
+      }
+    },
+    "DY01": {
+      "version": "2026.12.24-1",
+      "as_of": "2026-12-24",
+      "status": "本版收录",
+      "rule": {
+        "id": "DY01",
+        "scope": "douyin",
+        "stages": [
+          "topic",
+          "script",
+          "copy"
+        ],
+        "kind": "禁止",
+        "categories": [],
+        "title": "谣言与虚假热点",
+        "check": "不得把未经证实的社会热点消息加工为确定事实，或用合成材料制造虚假新闻。",
+        "advice": "区分假设标题、转述和作者结论。把可证实的事实与推测分开，标注材料日期。",
+        "source": "dy2",
+        "section": "第 21 条",
+        "excerpt": "编造或者传播未经证实的信息"
+      },
+      "source": {
+        "title": "抖音社区自律公约",
+        "type": "平台原文",
+        "url": "https://www.douyin.com/rule/policy",
+        "verified": "2026-12-24",
+        "published": null,
+        "effective": "2022-09-13"
+      }
+    },
+    "DY02": {
+      "version": "2026.12.24-1",
+      "as_of": "2026-12-24",
+      "status": "本版收录",
+      "rule": {
+        "id": "DY02",
+        "scope": "douyin",
+        "stages": [
+          "script",
+          "copy",
+          "visual"
+        ],
+        "kind": "禁止",
+        "categories": [],
+        "title": "夸张标题严重偏离内容",
+        "check": "标题作无条件承诺而正文仅有局部测试，严重不符时有违规风险。疑问句仍要检查实际承诺。",
+        "advice": "将样本范围和限定条件写回标题，不能只靠末尾免责声明。",
+        "source": "dyagr2",
+        "section": "内容发布规范",
+        "excerpt": "使用夸张标题，内容与标题严重不符的"
+      },
+      "source": {
+        "title": "抖音用户服务协议",
+        "type": "平台原文",
+        "url": "https://www.douyin.com/draft/douyin_agreement/douyin_agreement_user.html?id=6773906068725565448",
+        "verified": "2026-12-24",
+        "published": "2026-02-13",
+        "effective": "2026-02-20"
+      }
+    },
+    "DY03": {
+      "version": "2026.12.24-1",
+      "as_of": "2026-12-24",
+      "status": "本版收录",
+      "rule": {
+        "id": "DY03",
+        "scope": "douyin",
+        "stages": [
+          "topic",
+          "script",
+          "visual"
+        ],
+        "kind": "倡导",
+        "categories": [],
+        "title": "清晰完整的原创内容",
+        "check": "平台鼓励原创、有实质内容的讲解，建议减少拼接网络图片和粗劣特效。",
+        "advice": "用本人演示、方法比较或可复核例子替代无关素材。未见成片不能判断画质或模板化。",
+        "source": "dy2",
+        "section": "平台倡导第 2、3、7 项",
+        "excerpt": "鼓励原创、优质的内容"
+      },
+      "source": {
+        "title": "抖音社区自律公约",
+        "type": "平台原文",
+        "url": "https://www.douyin.com/rule/policy",
+        "verified": "2026-12-24",
+        "published": null,
+        "effective": "2022-09-13"
+      }
+    },
+    "DY04": {
+      "version": "2026.12.24-1",
+      "as_of": "2026-12-24",
+      "status": "本版收录",
+      "rule": {
+        "id": "DY04",
+        "scope": "douyin",
+        "stages": [
+          "script",
+          "copy",
+          "visual"
+        ],
+        "kind": "禁止",
+        "categories": [
+          "marketing"
+        ],
+        "title": "未经许可的商业导流",
+        "check": "核对推广二维码、站外账号、其他平台水印和标志是否在引导跳转，尤其是未获许可的商业推广或危险去向。",
+        "advice": "独立检查口播、封面、简介、评论。工具名和正常资料引用本身不足以认定导流。",
+        "source": "dy2",
+        "section": "第 34 条",
+        "excerpt": "未经平台许可发布带有商业推广性质的活动链接、二维码"
+      },
+      "source": {
+        "title": "抖音社区自律公约",
+        "type": "平台原文",
+        "url": "https://www.douyin.com/rule/policy",
+        "verified": "2026-12-24",
+        "published": null,
+        "effective": "2022-09-13"
+      }
+    },
+    "DY05": {
+      "version": "2026.12.24-1",
+      "as_of": "2026-12-24",
+      "status": "本版收录",
+      "rule": {
+        "id": "DY05",
+        "scope": "douyin",
+        "stages": [
+          "topic",
+          "script",
+          "copy"
+        ],
+        "kind": "禁止",
+        "categories": [
+          "marketing",
+          "technology"
+        ],
+        "title": "夸大产品宣传",
+        "check": "营销中不得虚构性能、销量、用户评价或用标题党引战。无商业宣传语境时不能套用本条判普通评论。",
+        "advice": "展示实测环境，给出测量口径。不得将一个子任务的提速写成整个业务提速。",
+        "source": "dy2",
+        "section": "第 33 条",
+        "excerpt": "虚假或者引人误解的商业宣传"
+      },
+      "source": {
+        "title": "抖音社区自律公约",
+        "type": "平台原文",
+        "url": "https://www.douyin.com/rule/policy",
+        "verified": "2026-12-24",
+        "published": null,
+        "effective": "2022-09-13"
+      }
+    },
+    "DY06": {
+      "version": "2026.12.24-1",
+      "as_of": "2026-12-24",
+      "status": "本版收录",
+      "rule": {
+        "id": "DY06",
+        "scope": "douyin",
+        "stages": [
+          "topic",
+          "script",
+          "copy"
+        ],
+        "kind": "禁止",
+        "categories": [
+          "finance",
+          "health"
+        ],
+        "title": "资质与收益承诺",
+        "check": "无相应资质或认证涉及医疗、金融专业服务，或虚构收益和快速致富骗局，存在明文限制。",
+        "advice": "核实服务资质及推广目的，区分公共新闻报道和提供个体投资服务。",
+        "source": "dy2",
+        "section": "第 33、35 条",
+        "excerpt": "不具有相关资质证照"
+      },
+      "source": {
+        "title": "抖音社区自律公约",
+        "type": "平台原文",
+        "url": "https://www.douyin.com/rule/policy",
+        "verified": "2026-12-24",
+        "published": null,
+        "effective": "2022-09-13"
+      }
+    },
+    "DY07": {
+      "version": "2026.12.24-1",
+      "as_of": "2026-12-24",
+      "status": "本版收录",
+      "rule": {
+        "id": "DY07",
+        "scope": "douyin",
+        "stages": [
+          "script",
+          "copy",
+          "account"
+        ],
+        "kind": "禁止",
+        "categories": [],
+        "title": "作弊与诱骗",
+        "check": "禁止刷量、欺骗用户互动，或批量重复发垃圾信息诱导站外点击。",
+        "advice": "核查交换条件、欺骗手段和批量行为。不要把真诚征询意见一概当刷量。",
+        "source": "dy2",
+        "section": "第 32、35 条",
+        "excerpt": "骗取虚假互动"
+      },
+      "source": {
+        "title": "抖音社区自律公约",
+        "type": "平台原文",
+        "url": "https://www.douyin.com/rule/policy",
+        "verified": "2026-12-24",
+        "published": null,
+        "effective": "2022-09-13"
+      }
+    },
+    "DY08": {
+      "version": "2026.12.24-1",
+      "as_of": "2026-12-24",
+      "status": "本版收录",
+      "rule": {
+        "id": "DY08",
+        "scope": "douyin",
+        "stages": [
+          "script",
+          "visual"
+        ],
+        "kind": "禁止",
+        "categories": [],
+        "title": "素材侵权",
+        "check": "未经许可且无法律依据使用他人作品并侵害权利的内容受处置。",
+        "advice": "核实素材和配乐权利范围，保留授权。提及作品名不等于使用作品。",
+        "source": "dy2",
+        "section": "第 25 条",
+        "excerpt": "不应上传侵犯他人知识产权的作品"
+      },
+      "source": {
+        "title": "抖音社区自律公约",
+        "type": "平台原文",
+        "url": "https://www.douyin.com/rule/policy",
+        "verified": "2026-12-24",
+        "published": null,
+        "effective": "2022-09-13"
+      }
+    },
+    "DY09": {
+      "version": "2026.12.24-1",
+      "as_of": "2026-12-24",
+      "status": "本版收录",
+      "rule": {
+        "id": "DY09",
+        "scope": "douyin",
+        "stages": [
+          "script",
+          "visual",
+          "declaration"
+        ],
+        "kind": "必须",
+        "categories": [
+          "ai"
+        ],
+        "title": "主动声明 AI",
+        "check": "使用平台 AI 特效或第三方工具生成并发布的视频、图片、文本、音频需声明。仅凭稿件谈论 AI 无法判断制作方式。",
+        "advice": "在作品声明选择“内容由AI生成”或当前同义选项。核对实际发布成品，不能只在简介写标签。",
+        "source": "dyaiex",
+        "section": "创作者主动添加标识指引、常见问题",
+        "excerpt": "使用AIGC技术辅助创作本身不违反平台规则"
+      },
+      "source": {
+        "title": "抖音关于升级 AI 内容标识功能的公告",
+        "type": "平台原文",
+        "url": "https://trust.douyin.com/article/69831756697378034?enter_from=channel_page&channel=safety",
+        "verified": "2026-12-24",
+        "published": "2025-09-01",
+        "effective": "2025-09-01"
+      }
+    },
+    "DY10": {
+      "version": "2026.12.24-1",
+      "as_of": "2026-12-24",
+      "status": "本版收录",
+      "rule": {
+        "id": "DY10",
+        "scope": "douyin",
+        "stages": [
+          "account"
+        ],
+        "kind": "禁止",
+        "categories": [],
+        "title": "未授权工具干扰服务",
+        "check": "不得用插件、自动化程序等干扰抖音或违规接入和收集、处理平台信息。",
+        "advice": "核对工具授权范围与实际动作。此项需要操作记录，口播提及脚本不构成操作证据。",
+        "source": "dyagr2",
+        "section": "第 5.1 条",
+        "excerpt": "使用任何自动化程序、软件或类似工具接入抖音"
+      },
+      "source": {
+        "title": "抖音用户服务协议",
+        "type": "平台原文",
+        "url": "https://www.douyin.com/draft/douyin_agreement/douyin_agreement_user.html?id=6773906068725565448",
+        "verified": "2026-12-24",
+        "published": "2026-02-13",
+        "effective": "2026-02-20"
+      }
+    },
+    "DY11": {
+      "version": "2026.12.24-1",
+      "as_of": "2026-12-24",
+      "status": "本版收录",
+      "rule": {
+        "id": "DY11",
+        "scope": "douyin",
+        "stages": [
+          "topic",
+          "script",
+          "visual"
+        ],
+        "kind": "禁止",
+        "categories": [
+          "minors"
+        ],
+        "title": "人身权益与危险内容",
+        "check": "重点排查煽动暴力、危险模仿、网络暴力、泄露隐私、色情及伤害未成年人等情形。",
+        "advice": "区分警示教育和教唆，去除可识别隐私及不必要的刺激画面。",
+        "source": "dy2",
+        "section": "第 1、9 至 20、26 至 31 条",
+        "excerpt": "侵犯隐私与个人信息"
+      },
+      "source": {
+        "title": "抖音社区自律公约",
+        "type": "平台原文",
+        "url": "https://www.douyin.com/rule/policy",
+        "verified": "2026-12-24",
+        "published": null,
+        "effective": "2022-09-13"
+      }
+    },
+    "DY12": {
+      "version": "2026.12.24-1",
+      "as_of": "2026-12-24",
+      "status": "本版收录",
+      "rule": {
+        "id": "DY12",
+        "scope": "douyin",
+        "stages": [
+          "account",
+          "appeal"
+        ],
+        "kind": "治理案例",
+        "categories": [
+          "marketing"
+        ],
+        "title": "恶意营销的推荐风险",
+        "check": "造谣、侮辱贬损、商业诋毁类营销有减少推荐、下架及账号限制的公开报道。",
+        "advice": "核对具体处罚通知，不能由一次播放下滑反推账号被罚。",
+        "source": "dynew",
+        "section": "2026 年 8 月报道",
+        "excerpt": "内容减少推荐"
+      },
+      "source": {
+        "title": "财联社·抖音恶意营销治理报道",
+        "type": "媒体报道",
+        "url": "https://www.chinastarmarket.cn/detail/2463673",
+        "verified": "2026-12-24",
+        "published": "2026-08-25",
+        "effective": null
+      }
+    },
+    "DY13": {
+      "version": "2026.12.24-1",
+      "as_of": "2026-12-24",
+      "status": "本版收录",
+      "rule": {
+        "id": "DY13",
+        "scope": "douyin",
+        "stages": [
+          "appeal"
+        ],
+        "kind": "处置说明",
+        "categories": [],
+        "title": "侵权申诉",
+        "check": "收到侵权投诉处理且有异议时，按应用通知提交不侵权声明及权利证明。",
+        "advice": "保留工程、原始素材、许可和处置通知，本条针对侵权争议。",
+        "source": "dyagr2",
+        "section": "第 6.2 条",
+        "excerpt": "提交不侵权声明"
+      },
+      "source": {
+        "title": "抖音用户服务协议",
+        "type": "平台原文",
+        "url": "https://www.douyin.com/draft/douyin_agreement/douyin_agreement_user.html?id=6773906068725565448",
+        "verified": "2026-12-24",
+        "published": "2026-02-13",
+        "effective": "2026-02-20"
+      }
+    },
+    "EXP01": {
+      "version": "2026.12.24-1",
+      "as_of": "2026-12-24",
+      "status": "个案参考",
+      "rule": {
+        "id": "EXP01",
+        "scope": "douyin",
+        "stages": [
+          "experience"
+        ],
+        "kind": "经验",
+        "categories": [],
+        "title": "推荐流量结构",
+        "check": "创作者以主页和推荐页的流量结构定位异常，原帖的时间和比例属于个人经验。",
+        "advice": "只用作自查线索，不使用固定播放阈值。",
+        "source": "a1",
+        "section": "生财个案·数据排查",
+        "excerpt": null
+      },
+      "source": {
+        "title": "生财·AI 自媒体防限流复盘",
+        "type": "创作者经验",
+        "url": "https://scys.com/articleDetail/xq_topic/45548142284552448",
+        "verified": "2026-12-24",
+        "published": "2026-12-13",
+        "effective": null
+      }
+    },
+    "EXP02": {
+      "version": "2026.12.24-1",
+      "as_of": "2026-12-24",
+      "status": "个案参考",
+      "rule": {
+        "id": "EXP02",
+        "scope": "douyin",
+        "stages": [
+          "experience"
+        ],
+        "kind": "经验",
+        "categories": [
+          "ai"
+        ],
+        "title": "模板与实操",
+        "check": "作者回顾数字人配模板和改用实操录屏后的差异。未控制题材、账号等变量。",
+        "advice": "不推断数字人一律受罚或录屏保证恢复。",
+        "source": "a3",
+        "section": "生财收录公众号·个人经验",
+        "excerpt": null
+      },
+      "source": {
+        "title": "生财收录·旺小哥的托管账号复盘",
+        "type": "创作者经验",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzkyODkzOTM0NQ==&mid=2247500115&idx=1&sn=cba223a40b9c51575a847b3c3f60a201",
+        "verified": "2026-12-24",
+        "published": "2026-12-17",
+        "effective": null
+      }
+    },
+    "EXP03": {
+      "version": "2026.12.24-1",
+      "as_of": "2026-12-24",
+      "status": "个案参考",
+      "rule": {
+        "id": "EXP03",
+        "scope": "xhs",
+        "stages": [
+          "experience"
+        ],
+        "kind": "经验",
+        "categories": [],
+        "title": "重复画面与应用图标",
+        "check": "作者报告收到搬运或重复素材提示。关于手机图标触发限流的判断未获平台证实。",
+        "advice": "检查素材来源和多条重复程度，不建立工具名黑名单。",
+        "source": "ared",
+        "section": "生财个案·违规与限流",
+        "excerpt": null
+      },
+      "source": {
+        "title": "生财·小红书 AI 自媒体复盘",
+        "type": "创作者经验",
+        "url": "https://scys.com/articleDetail/xq_topic/14425821555424252",
+        "verified": "2026-12-24",
+        "published": "2026-12-11",
+        "effective": null
+      }
+    },
+    "EXP04": {
+      "version": "2026.12.24-1",
+      "as_of": "2026-12-24",
+      "status": "个案参考",
+      "rule": {
+        "id": "EXP04",
+        "scope": "youtube",
+        "stages": [
+          "experience"
+        ],
+        "kind": "经验",
+        "categories": [],
+        "title": "创收资格变化",
+        "check": "作者自述多个故事类频道同时因同质化失去 YPP 资格。",
+        "advice": "仅作复盘案例，不能据此判定限流、版权侵权或通用处罚强度。",
+        "source": "ayt",
+        "section": "生财个案·同质化",
+        "excerpt": null
+      },
+      "source": {
+        "title": "生财·YouTube 长视频创收复盘",
+        "type": "创作者经验",
+        "url": "https://scys.com/articleDetail/xq_topic/14425582822541882",
+        "verified": "2026-12-24",
+        "published": "2026-09-11",
+        "effective": null
+      }
+    },
+    "RH01": {
+      "version": "2026.12.24-1",
+      "as_of": "2026-12-24",
+      "status": "本版收录",
+      "rule": {
+        "id": "RH01",
+        "scope": "xhs",
+        "stages": [
+          "topic",
+          "script",
+          "copy",
+          "visual"
+        ],
+        "kind": "风险提示",
+        "categories": [],
+        "title": "缺乏真实体验的产品分享",
+        "check": "社区规范将无真实体验、未还原真实感受、过分参照商家指引等列为不鼓励的分享方式。",
+        "advice": "区分亲身体验、公开资料分析和商家观点，不替用户虚构经历。",
+        "source": "red",
+        "section": "4.1.4",
+        "excerpt": "无真实体验经历、未还原真实感受"
+      },
+      "source": {
+        "title": "小红书社区规范",
+        "type": "平台原文",
+        "url": "https://agree.xiaohongshu.com/h5/terms/ZXXY20221213003/-1",
+        "verified": "2026-12-24",
+        "published": "2021-12-17",
+        "effective": "2021-12-24"
+      }
+    },
+    "RH02": {
+      "version": "2026.12.24-1",
+      "as_of": "2026-12-24",
+      "status": "本版收录",
+      "rule": {
+        "id": "RH02",
+        "scope": "xhs",
+        "stages": [
+          "script",
+          "copy",
+          "visual"
+        ],
+        "kind": "限制推荐",
+        "categories": [],
+        "title": "夸张猎奇标题",
+        "check": "夸张、猎奇和图文不符可能受调控，须结合内容是否兑现来判断。",
+        "advice": "限定测试对象、周期和结论，核对封面承诺。感叹号、问号本身不构成违规。",
+        "source": "rreal",
+        "section": "真诚分享·避免夸张猎奇吸引点击",
+        "excerpt": null
+      },
+      "source": {
+        "title": "小红书社区公约 2.0（长图）",
+        "type": "平台原文",
+        "url": "https://fe.xiaohongshu.com/ditto/vincent/e13cbe5b6a5e4f7794971b4597ab35bd?naviHidden=yes&fullscreen=true&source=splash",
+        "verified": "2026-12-24",
+        "published": null,
+        "effective": null
+      }
+    },
+    "RH03": {
+      "version": "2026.12.24-1",
+      "as_of": "2026-12-24",
+      "status": "本版收录",
+      "rule": {
+        "id": "RH03",
+        "scope": "xhs",
+        "stages": [
+          "script",
+          "copy",
+          "visual"
+        ],
+        "kind": "禁止",
+        "categories": [
+          "marketing"
+        ],
+        "title": "引导站外交易",
+        "check": "不得绕过官方工具，通过个人联系方式、二维码、外站账号等引导站外或线下交易。",
+        "advice": "用官方交易工具。区分交易邀约和正常的工具名称、公开出处、投诉热线。",
+        "source": "rreal",
+        "section": "有序经营·通过平台工具完成交易",
+        "excerpt": null
+      },
+      "source": {
+        "title": "小红书社区公约 2.0（长图）",
+        "type": "平台原文",
+        "url": "https://fe.xiaohongshu.com/ditto/vincent/e13cbe5b6a5e4f7794971b4597ab35bd?naviHidden=yes&fullscreen=true&source=splash",
+        "verified": "2026-12-24",
+        "published": null,
+        "effective": null
+      }
+    },
+    "RH04": {
+      "version": "2026.12.24-1",
+      "as_of": "2026-12-24",
+      "status": "本版收录",
+      "rule": {
+        "id": "RH04",
+        "scope": "xhs",
+        "stages": [
+          "script",
+          "copy",
+          "visual",
+          "account"
+        ],
+        "kind": "风险提示",
+        "categories": [],
+        "title": "联系方式与站外水印",
+        "check": "规范将用于导流的微信号、手机号、网址、二维码、水印等列为不鼓励的行为。",
+        "advice": "检查引导语、主页和评论上下文，不能凭出现应用图标就判限流。",
+        "source": "red",
+        "section": "3.2",
+        "excerpt": "发布导流到其他平台的联系方式"
+      },
+      "source": {
+        "title": "小红书社区规范",
+        "type": "平台原文",
+        "url": "https://agree.xiaohongshu.com/h5/terms/ZXXY20221213003/-1",
+        "verified": "2026-12-24",
+        "published": "2021-12-17",
+        "effective": "2021-12-24"
+      }
+    },
+    "RH05": {
+      "version": "2026.12.24-1",
+      "as_of": "2026-12-24",
+      "status": "本版收录",
+      "rule": {
+        "id": "RH05",
+        "scope": "xhs",
+        "stages": [
+          "account"
+        ],
+        "kind": "禁止",
+        "categories": [],
+        "title": "恶意注册、机器发布和刷量",
+        "check": "禁止恶意注册、非正常模式的批量、高频、机器发布笔记及脚本和人刷伪造数据等作弊行为。规则没有给统一的每日安全条数。",
+        "advice": "核对实际发帖记录，区别正常平台功能与异常操作。",
+        "source": "red",
+        "section": "4.4.1、4.4.3、4.4.4",
+        "excerpt": "批量发布、高频发布、机器发布"
+      },
+      "source": {
+        "title": "小红书社区规范",
+        "type": "平台原文",
+        "url": "https://agree.xiaohongshu.com/h5/terms/ZXXY20221213003/-1",
+        "verified": "2026-12-24",
+        "published": "2021-12-17",
+        "effective": "2021-12-24"
+      }
+    },
+    "RH06": {
+      "version": "2026.12.24-1",
+      "as_of": "2026-12-24",
+      "status": "本版收录",
+      "rule": {
+        "id": "RH06",
+        "scope": "xhs",
+        "stages": [
+          "account"
+        ],
+        "kind": "限制推荐",
+        "categories": [
+          "ai"
+        ],
+        "title": "托管账号模拟真人",
+        "check": "托管代写、代发、模拟真人互动可能受警告或限制分发。全托管等严重情况可封禁。",
+        "advice": "核对代运营行为，不能把人审稿件使用 AI 辅助直接判成账号托管。",
+        "source": "rxai",
+        "section": "公告转载第 1、2 项",
+        "excerpt": "限制内容分发"
+      },
+      "source": {
+        "title": "澎湃新闻转载薯管家·打击 AI 托管运营账号公告",
+        "type": "公告转载",
+        "url": "https://www.thepaper.cn/newsDetail_forward_32741496",
+        "verified": "2026-12-24",
+        "published": "2026-03-10",
+        "effective": null
+      }
+    },
+    "RH07": {
+      "version": "2026.12.24-1",
+      "as_of": "2026-12-24",
+      "status": "本版收录",
+      "rule": {
+        "id": "RH07",
+        "scope": "xhs",
+        "stages": [
+          "script",
+          "declaration"
+        ],
+        "kind": "倡导",
+        "categories": [
+          "ai"
+        ],
+        "title": "说明 AI 参与方式",
+        "check": "社区公约建议明确说明 AI 生成、润色、优化等参与情况。实际发布生成合成内容还要执行标识规定。",
+        "advice": "区分辅助与成片生成，可在简介写清“本人测试，AI 配音”等真实分工。",
+        "source": "rreal",
+        "section": "真诚分享·主动标明使用 AI 辅助工具",
+        "excerpt": null
+      },
+      "source": {
+        "title": "小红书社区公约 2.0（长图）",
+        "type": "平台原文",
+        "url": "https://fe.xiaohongshu.com/ditto/vincent/e13cbe5b6a5e4f7794971b4597ab35bd?naviHidden=yes&fullscreen=true&source=splash",
+        "verified": "2026-12-24",
+        "published": null,
+        "effective": null
+      }
+    },
+    "RH08": {
+      "version": "2026.12.24-1",
+      "as_of": "2026-12-24",
+      "status": "本版收录",
+      "rule": {
+        "id": "RH08",
+        "scope": "xhs",
+        "stages": [
+          "topic",
+          "script",
+          "visual"
+        ],
+        "kind": "治理案例",
+        "categories": [
+          "ai"
+        ],
+        "title": "AI 伪造与洗稿",
+        "check": "媒体转述平台反对 AI 洗稿、教规避审核、冒用他人声脸、捏造社会热点引流。",
+        "advice": "结合原始素材和授权复核，报道不能单独支撑新增强制条件。",
+        "source": "rnew",
+        "section": "8 月规则报道",
+        "excerpt": "捏造新闻事件"
+      },
+      "source": {
+        "title": "IT之家·小红书 AI 治理规则公告报道",
+        "type": "媒体报道",
+        "url": "https://www.ithome.com/0/987/042.htm",
+        "verified": "2026-12-24",
+        "published": "2026-08-07",
+        "effective": null
+      }
+    },
+    "RH09": {
+      "version": "2026.12.24-1",
+      "as_of": "2026-12-24",
+      "status": "本版收录",
+      "rule": {
+        "id": "RH09",
+        "scope": "xhs",
+        "stages": [
+          "topic",
+          "script",
+          "copy"
+        ],
+        "kind": "倡导",
+        "categories": [
+          "health",
+          "finance"
+        ],
+        "title": "真实性与专业意见",
+        "check": "抵制虚假人设、恶意对立和无依据的产品功效。缺乏相关职业资质时避免给个人提供投资、医疗、购房指导。",
+        "advice": "注明评价依据与利益关系，勿编造收入、身份、效果或消费经历。",
+        "source": "rreal",
+        "section": "真诚分享、有序经营",
+        "excerpt": null
+      },
+      "source": {
+        "title": "小红书社区公约 2.0（长图）",
+        "type": "平台原文",
+        "url": "https://fe.xiaohongshu.com/ditto/vincent/e13cbe5b6a5e4f7794971b4597ab35bd?naviHidden=yes&fullscreen=true&source=splash",
+        "verified": "2026-12-24",
+        "published": null,
+        "effective": null
+      }
+    },
+    "RH10": {
+      "version": "2026.12.24-1",
+      "as_of": "2026-12-24",
+      "status": "本版收录",
+      "rule": {
+        "id": "RH10",
+        "scope": "xhs",
+        "stages": [
+          "topic",
+          "script",
+          "visual"
+        ],
+        "kind": "禁止",
+        "categories": [
+          "minors"
+        ],
+        "title": "危害与隐私",
+        "check": "核查侵害未成年人权益、色情、诈骗赌博、侵犯隐私以及攻击性内容。",
+        "advice": "不要展示他人的敏感资料或教唆危险行为。",
+        "source": "red",
+        "section": "2.2 至 2.4、4.1、第五章",
+        "excerpt": "保护未成年人合法权益"
+      },
+      "source": {
+        "title": "小红书社区规范",
+        "type": "平台原文",
+        "url": "https://agree.xiaohongshu.com/h5/terms/ZXXY20221213003/-1",
+        "verified": "2026-12-24",
+        "published": "2021-12-17",
+        "effective": "2021-12-24"
+      }
+    },
+    "RH11": {
+      "version": "2026.12.24-1",
+      "as_of": "2026-12-24",
+      "status": "本版收录",
+      "rule": {
+        "id": "RH11",
+        "scope": "xhs",
+        "stages": [
+          "account",
+          "appeal"
+        ],
+        "kind": "处置说明",
+        "categories": [],
+        "title": "限制展示与申诉",
+        "check": "平台可能扣除作弊数据、限制或禁止展示、禁言、封禁。",
+        "advice": "有异议可在应用帮助与客服中选择笔记或账号申诉，附原稿和制作证据。",
+        "source": "red",
+        "section": "第六章",
+        "excerpt": "限制展示范围"
+      },
+      "source": {
+        "title": "小红书社区规范",
+        "type": "平台原文",
+        "url": "https://agree.xiaohongshu.com/h5/terms/ZXXY20221213003/-1",
+        "verified": "2026-12-24",
+        "published": "2021-12-17",
+        "effective": "2021-12-24"
+      }
+    },
+    "RH12": {
+      "version": "2026.12.24-1",
+      "as_of": "2026-12-24",
+      "status": "尚未生效",
+      "rule": {
+        "id": "RH12",
+        "scope": "xhs",
+        "stages": [
+          "account"
+        ],
+        "kind": "禁止",
+        "categories": [],
+        "title": "未经授权的软件接入",
+        "check": "不得通过非平台开发、授权、许可的第三方软件、插件、系统登录或使用平台。",
+        "advice": "先确认该协议是否已生效，再核对接入许可。",
+        "source": "ragr1",
+        "section": "5.3（3）",
+        "excerpt": "非我们开发、授权、许可的第三方软件"
+      },
+      "source": {
+        "title": "小红书用户服务协议（新版本）",
+        "type": "平台原文",
+        "url": "https://agree.xiaohongshu.com/h5/terms/ZXXY20220331001/-1",
+        "verified": "2026-12-24",
+        "published": "2026-12-22",
+        "effective": "2026-12-29"
+      }
+    },
+    "RH13": {
+      "version": "2026.12.24-1",
+      "as_of": "2026-12-24",
+      "status": "尚未生效",
+      "rule": {
+        "id": "RH13",
+        "scope": "xhs",
+        "stages": [
+          "script",
+          "declaration"
+        ],
+        "kind": "必须",
+        "categories": [
+          "ai"
+        ],
+        "title": "非真实内容标识",
+        "check": "不得将合成内容谎称真实或恶意处理 AI 标识，应显著标识相关非真实信息。",
+        "advice": "公开说明生成部分，保留原始标识。",
+        "source": "ragr1",
+        "section": "5.2",
+        "excerpt": "将合成内容谎称为真实内容"
+      },
+      "source": {
+        "title": "小红书用户服务协议（新版本）",
+        "type": "平台原文",
+        "url": "https://agree.xiaohongshu.com/h5/terms/ZXXY20220331001/-1",
+        "verified": "2026-12-24",
+        "published": "2026-12-22",
+        "effective": "2026-12-29"
+      }
+    },
+    "WX01": {
+      "version": "2026.12.24-1",
+      "as_of": "2026-12-24",
+      "status": "本版收录",
+      "rule": {
+        "id": "WX01",
+        "scope": "shipinhao",
+        "stages": [
+          "script",
+          "copy"
+        ],
+        "kind": "禁止",
+        "categories": [],
+        "title": "奖励或胁迫换互动",
+        "check": "将资料、抽奖机会等好处与点赞、关注、转发、评论绑定，或用诅咒和道德胁迫促互动。",
+        "advice": "解除领奖条件。区分无奖励的正常问题、案例引述、反面提醒和作者本人发出的邀请。",
+        "source": "wx",
+        "section": "4.4.1 至 4.4.2",
+        "excerpt": "利诱用户进行分享、关注、点赞和评论"
+      },
+      "source": {
+        "title": "微信视频号运营规范",
+        "type": "平台原文",
+        "url": "https://weixin.qq.com/cgi-bin/readtemplate?lang=zh_CN&t=weixin_agreement&s=video",
+        "verified": "2026-12-24",
+        "published": null,
+        "effective": null
+      }
+    },
+    "WX02": {
+      "version": "2026.12.24-1",
+      "as_of": "2026-12-24",
+      "status": "本版收录",
+      "rule": {
+        "id": "WX02",
+        "scope": "shipinhao",
+        "stages": [
+          "script",
+          "copy",
+          "visual"
+        ],
+        "kind": "禁止",
+        "categories": [],
+        "title": "题文、链接与内容不符",
+        "check": "核对标题、简介、话题、配音和实际内容，防止故意隐藏关键信息、诱导观看或链接无关。",
+        "advice": "展示承诺的结果与限制，核对已选短版。简介补充有依据的背景事实，不必逐字出现在口播中。",
+        "source": "wx",
+        "section": "5.11 及子项",
+        "excerpt": "视频配音与画面不相关"
+      },
+      "source": {
+        "title": "微信视频号运营规范",
+        "type": "平台原文",
+        "url": "https://weixin.qq.com/cgi-bin/readtemplate?lang=zh_CN&t=weixin_agreement&s=video",
+        "verified": "2026-12-24",
+        "published": null,
+        "effective": null
+      }
+    },
+    "WX03": {
+      "version": "2026.12.24-1",
+      "as_of": "2026-12-24",
+      "status": "本版收录",
+      "rule": {
+        "id": "WX03",
+        "scope": "shipinhao",
+        "stages": [
+          "copy",
+          "visual"
+        ],
+        "kind": "禁止",
+        "categories": [],
+        "title": "虚假悬念",
+        "check": "开头或标题承诺的结果全片未呈现，或故意截断引导去链接看完整版。",
+        "advice": "确认观众能在本条看到核心答案。正常设问并在后文回答不适用。",
+        "source": "wxc",
+        "section": "6.4、6.5、8.4",
+        "excerpt": "视频提示事情有下文，但最终没有揭晓结果"
+      },
+      "source": {
+        "title": "视频号常见违规内容概览",
+        "type": "平台原文",
+        "url": "https://weixin.qq.com/cgi-bin/readtemplate?lang=zh_CN&s=video_guide&t=weixin_agreement",
+        "verified": "2026-12-24",
+        "published": null,
+        "effective": null
+      }
+    },
+    "WX04": {
+      "version": "2026.12.24-1",
+      "as_of": "2026-12-24",
+      "status": "本版收录",
+      "rule": {
+        "id": "WX04",
+        "scope": "shipinhao",
+        "stages": [
+          "script",
+          "account",
+          "visual"
+        ],
+        "kind": "禁止",
+        "categories": [],
+        "title": "批量同质化编造",
+        "check": "批量用近似情节、文案和元素编造内容，可能侵权、骚扰或降低体验。",
+        "advice": "须有多条作品的对比证据。统一片头或栏目风格不能独立证明。",
+        "source": "wx",
+        "section": "5.12",
+        "excerpt": "编造的同质化内容"
+      },
+      "source": {
+        "title": "微信视频号运营规范",
+        "type": "平台原文",
+        "url": "https://weixin.qq.com/cgi-bin/readtemplate?lang=zh_CN&t=weixin_agreement&s=video",
+        "verified": "2026-12-24",
+        "published": null,
+        "effective": null
+      }
+    },
+    "WX05": {
+      "version": "2026.12.24-1",
+      "as_of": "2026-12-24",
+      "status": "本版收录",
+      "rule": {
+        "id": "WX05",
+        "scope": "shipinhao",
+        "stages": [
+          "visual"
+        ],
+        "kind": "限制推荐",
+        "categories": [],
+        "title": "低质制作",
+        "check": "轮播大字、简单拼凑、模糊黑边、音画无关、片段重复、过度剪裁等列入低质范围。平台可减少推荐。",
+        "advice": "核实画面、声音和字幕。仅有脚本时标记未检查，不据此判低质。",
+        "source": "wx",
+        "section": "5.14.1 至 5.14.3、6.1",
+        "excerpt": "采用轮播文字、大字覆盖、简单拼凑内容"
+      },
+      "source": {
+        "title": "微信视频号运营规范",
+        "type": "平台原文",
+        "url": "https://weixin.qq.com/cgi-bin/readtemplate?lang=zh_CN&t=weixin_agreement&s=video",
+        "verified": "2026-12-24",
+        "published": null,
+        "effective": null
+      }
+    },
+    "WX06": {
+      "version": "2026.12.24-1",
+      "as_of": "2026-12-24",
+      "status": "本版收录",
+      "rule": {
+        "id": "WX06",
+        "scope": "shipinhao",
+        "stages": [
+          "topic",
+          "script",
+          "copy"
+        ],
+        "kind": "限制推荐",
+        "categories": [
+          "news"
+        ],
+        "title": "过时新闻",
+        "check": "严重超过时效的新闻或事件可按低质处理。没有统一的过期天数。",
+        "advice": "标注事件时间和截至日期，补查最新进展。以历史复盘为目的需交代回顾语境。",
+        "source": "wx",
+        "section": "5.14.4、6.1",
+        "excerpt": "新闻或事件已严重超过时效"
+      },
+      "source": {
+        "title": "微信视频号运营规范",
+        "type": "平台原文",
+        "url": "https://weixin.qq.com/cgi-bin/readtemplate?lang=zh_CN&t=weixin_agreement&s=video",
+        "verified": "2026-12-24",
+        "published": null,
+        "effective": null
+      }
+    },
+    "WX07": {
+      "version": "2026.12.24-1",
+      "as_of": "2026-12-24",
+      "status": "本版收录",
+      "rule": {
+        "id": "WX07",
+        "scope": "shipinhao",
+        "stages": [
+          "script",
+          "copy",
+          "visual"
+        ],
+        "kind": "禁止",
+        "categories": [
+          "marketing"
+        ],
+        "title": "风险导流",
+        "check": "核对站外账号、链接、二维码、联系方式和跨站搜索话术是否在引导站外流转或带来欺诈风险。",
+        "advice": "区分软件演示、媒体归属、公开投诉电话与索取个人联系方式、站外引流。",
+        "source": "wxc",
+        "section": "13.2、13.3",
+        "excerpt": "引流到视频号外平台，风险不可控"
+      },
+      "source": {
+        "title": "视频号常见违规内容概览",
+        "type": "平台原文",
+        "url": "https://weixin.qq.com/cgi-bin/readtemplate?lang=zh_CN&s=video_guide&t=weixin_agreement",
+        "verified": "2026-12-24",
+        "published": null,
+        "effective": null
+      }
+    },
+    "WX08": {
+      "version": "2026.12.24-1",
+      "as_of": "2026-12-24",
+      "status": "本版收录",
+      "rule": {
+        "id": "WX08",
+        "scope": "shipinhao",
+        "stages": [
+          "topic",
+          "script",
+          "copy"
+        ],
+        "kind": "禁止",
+        "categories": [
+          "marketing",
+          "finance",
+          "health"
+        ],
+        "title": "营销、荐股及医疗科普",
+        "check": "禁止无许可荐股、欺骗宣传、不可识别广告、夸大疗效或以医疗科普引流。",
+        "advice": "查资质、利益关系及证据。一般食品安全新闻不直接等同个体诊疗。",
+        "source": "wx",
+        "section": "4.6、5.15 至 5.20",
+        "excerpt": "广告不具有可识别性"
+      },
+      "source": {
+        "title": "微信视频号运营规范",
+        "type": "平台原文",
+        "url": "https://weixin.qq.com/cgi-bin/readtemplate?lang=zh_CN&t=weixin_agreement&s=video",
+        "verified": "2026-12-24",
+        "published": null,
+        "effective": null
+      }
+    },
+    "WX09": {
+      "version": "2026.12.24-1",
+      "as_of": "2026-12-24",
+      "status": "本版收录",
+      "rule": {
+        "id": "WX09",
+        "scope": "shipinhao",
+        "stages": [
+          "topic",
+          "script",
+          "copy",
+          "visual"
+        ],
+        "kind": "禁止",
+        "categories": [],
+        "title": "谣言、侵权及伤害",
+        "check": "不得传播不实信息、侵害隐私或知识产权、攻击他人、伤害未成年人或发布严重不适内容。",
+        "advice": "对涉案人区分报道、调查与判决，检查素材权利及匿名化。",
+        "source": "wx",
+        "section": "4.10、5.3 至 5.9",
+        "excerpt": "不实的信息"
+      },
+      "source": {
+        "title": "微信视频号运营规范",
+        "type": "平台原文",
+        "url": "https://weixin.qq.com/cgi-bin/readtemplate?lang=zh_CN&t=weixin_agreement&s=video",
+        "verified": "2026-12-24",
+        "published": null,
+        "effective": null
+      }
+    },
+    "WX10": {
+      "version": "2026.12.24-1",
+      "as_of": "2026-12-24",
+      "status": "本版收录",
+      "rule": {
+        "id": "WX10",
+        "scope": "shipinhao",
+        "stages": [
+          "account"
+        ],
+        "kind": "禁止",
+        "categories": [],
+        "title": "未许可第三方接入及刷量",
+        "check": "未经微信书面许可使用插件、外挂或第三方工具接入微信相关系统，或非正常获取互动数据。",
+        "advice": "另核对账号实际流程和授权，不根据讲稿推断账号违规。",
+        "source": "wx",
+        "section": "4.3、4.5",
+        "excerpt": "未经微信书面许可"
+      },
+      "source": {
+        "title": "微信视频号运营规范",
+        "type": "平台原文",
+        "url": "https://weixin.qq.com/cgi-bin/readtemplate?lang=zh_CN&t=weixin_agreement&s=video",
+        "verified": "2026-12-24",
+        "published": null,
+        "effective": null
+      }
+    },
+    "WX11": {
+      "version": "2026.12.24-1",
+      "as_of": "2026-12-24",
+      "status": "本版收录",
+      "rule": {
+        "id": "WX11",
+        "scope": "shipinhao",
+        "stages": [
+          "declaration",
+          "visual"
+        ],
+        "kind": "必须",
+        "categories": [],
+        "title": "独立判断原创资格",
+        "check": "声明原创要核实独立创作、画面、声音、脚本、文案版权和站内相似作品。简单二创、以公开时事新闻为主体、营销宣传、非独家授权等不得声明原创。",
+        "advice": "有自写解说不代表已具备声明资格。核对实质贡献、授权范围及作品归属，不确定时不预勾。",
+        "source": "wxorig",
+        "section": "第 2 部分",
+        "excerpt": "如下情形不得声明原创"
+      },
+      "source": {
+        "title": "微信视频号原创声明及相关功能使用须知",
+        "type": "平台原文",
+        "url": "https://support.weixin.qq.com/cgi-bin/mmtemplatepage-bin/pages/agreement/s6zCQ8q4oR2FpRXe",
+        "verified": "2026-12-24",
+        "published": null,
+        "effective": null
+      }
+    },
+    "WX12": {
+      "version": "2026.12.24-1",
+      "as_of": "2026-12-24",
+      "status": "本版收录",
+      "rule": {
+        "id": "WX12",
+        "scope": "shipinhao",
+        "stages": [
+          "visual",
+          "declaration"
+        ],
+        "kind": "必须",
+        "categories": [
+          "ai"
+        ],
+        "title": "合成事件必须可辨",
+        "check": "用 AI 或特效模拟事故、战争等，未明确标识易被误当真实发生的事件。",
+        "advice": "按平台功能标注 AI，并清楚提示模拟情境。原创与 AI 分别判断。",
+        "source": "wxc",
+        "section": "第 9 类",
+        "excerpt": "未明确标识是技术合成"
+      },
+      "source": {
+        "title": "视频号常见违规内容概览",
+        "type": "平台原文",
+        "url": "https://weixin.qq.com/cgi-bin/readtemplate?lang=zh_CN&s=video_guide&t=weixin_agreement",
+        "verified": "2026-12-24",
+        "published": null,
+        "effective": null
+      }
+    },
+    "WX13": {
+      "version": "2026.12.24-1",
+      "as_of": "2026-12-24",
+      "status": "本版收录",
+      "rule": {
+        "id": "WX13",
+        "scope": "shipinhao",
+        "stages": [
+          "appeal"
+        ],
+        "kind": "处置说明",
+        "categories": [],
+        "title": "处置与反馈",
+        "check": "平台可减少推荐、删除或限制服务。对处理有异议可按页面提示申诉。",
+        "advice": "保留原始视频和证据，在视频号创作者中心的创作者服务、帮助与反馈入口说明争议。",
+        "source": "wx",
+        "section": "6.1、7.3",
+        "excerpt": "采取减少推荐、删除内容"
+      },
+      "source": {
+        "title": "微信视频号运营规范",
+        "type": "平台原文",
+        "url": "https://weixin.qq.com/cgi-bin/readtemplate?lang=zh_CN&t=weixin_agreement&s=video",
+        "verified": "2026-12-24",
+        "published": null,
+        "effective": null
+      }
+    },
+    "WX14": {
+      "version": "2026.12.24-1",
+      "as_of": "2026-12-24",
+      "status": "本版收录",
+      "rule": {
+        "id": "WX14",
+        "scope": "shipinhao",
+        "stages": [
+          "topic",
+          "script"
+        ],
+        "kind": "倡导",
+        "categories": [],
+        "title": "诚实分享有价值信息",
+        "check": "真实使用，不故意误导，不干扰用户或操纵平台数据。",
+        "advice": "优先展示可复核过程，说明限制与尚无结论的部分。",
+        "source": "wx",
+        "section": "一、原则",
+        "excerpt": "分享好的内容"
+      },
+      "source": {
+        "title": "微信视频号运营规范",
+        "type": "平台原文",
+        "url": "https://weixin.qq.com/cgi-bin/readtemplate?lang=zh_CN&t=weixin_agreement&s=video",
+        "verified": "2026-12-24",
+        "published": null,
+        "effective": null
+      }
+    },
+    "WX15": {
+      "version": "2026.12.24-1",
+      "as_of": "2026-12-24",
+      "status": "本版收录",
+      "rule": {
+        "id": "WX15",
+        "scope": "shipinhao",
+        "stages": [
+          "topic",
+          "script",
+          "copy"
+        ],
+        "kind": "禁止",
+        "categories": [
+          "news"
+        ],
+        "title": "误导性信息和公众恐慌",
+        "check": "对热点隐去关键条件、歪曲事实引起错解，或把局部风险夸大为普遍危险引发恐慌，属于重点风险。",
+        "advice": "保留涉事范围、截至时间和调查状态，不能把总出货量写成已证实的问题产品量。",
+        "source": "wx",
+        "section": "5.4.3、5.5.3",
+        "excerpt": "歪曲事件具体信息和情况"
+      },
+      "source": {
+        "title": "微信视频号运营规范",
+        "type": "平台原文",
+        "url": "https://weixin.qq.com/cgi-bin/readtemplate?lang=zh_CN&t=weixin_agreement&s=video",
+        "verified": "2026-12-24",
+        "published": null,
+        "effective": null
+      }
+    },
+    "WX16": {
+      "version": "2026.12.24-1",
+      "as_of": "2026-12-24",
+      "status": "本版收录",
+      "rule": {
+        "id": "WX16",
+        "scope": "shipinhao",
+        "stages": [
+          "script",
+          "visual"
+        ],
+        "kind": "禁止",
+        "categories": [],
+        "title": "未经许可的搬运与侵权",
+        "check": "侵权的洗稿、搬运和仅靠裁切、镜像、改色等基础编辑挪用他人作品受禁止。",
+        "advice": "核查每段来源、许可或其他使用依据，不能仅凭口播能读出出处就通过视听版权项。",
+        "source": "wxc",
+        "section": "2.2.1",
+        "excerpt": "未经允许搬运他人作品"
+      },
+      "source": {
+        "title": "视频号常见违规内容概览",
+        "type": "平台原文",
+        "url": "https://weixin.qq.com/cgi-bin/readtemplate?lang=zh_CN&s=video_guide&t=weixin_agreement",
+        "verified": "2026-12-24",
+        "published": null,
+        "effective": null
+      }
+    },
+    "X01": {
+      "version": "2026.12.24-1",
+      "as_of": "2026-12-24",
+      "status": "本版收录",
+      "rule": {
+        "id": "X01",
+        "scope": "twitter",
+        "stages": [
+          "account"
+        ],
+        "kind": "禁止",
+        "categories": [],
+        "title": "非 API 网页自动化",
+        "check": "X 明确禁止用脚本操作站点等非 API 自动化，可能永久停号。留给人点击最后一步不能消除前面的脚本操作。",
+        "advice": "全程由本人操作网页与合规使用官方 API 是两条路径。离线准备文案不等于操作网站。须看实际流程，不从视频话题推断。",
+        "source": "xautos",
+        "section": "Ground Rules, Don’t",
+        "excerpt": "Use non-API-based forms of automation"
+      },
+      "source": {
+        "title": "X 自动化规则",
+        "type": "平台原文",
+        "url": "https://help.x.com/en/rules-and-policies/x-automation",
+        "verified": "2026-12-24",
+        "published": "2026-04",
+        "effective": null
+      }
+    },
+    "X02": {
+      "version": "2026.12.24-1",
+      "as_of": "2026-12-24",
+      "status": "本版收录",
+      "rule": {
+        "id": "X02",
+        "scope": "twitter",
+        "stages": [
+          "account",
+          "copy"
+        ],
+        "kind": "禁止",
+        "categories": [],
+        "title": "复制、删发和批量推广",
+        "check": "反复发相同或高度相似的帖子、反复删除重发、跨账号协同重复放大流量受禁止。",
+        "advice": "需历史或协调证据。一次发布、本人修改草稿、跨不同平台正常分发不能单独证明刷量。",
+        "source": "xauth",
+        "section": "Content Spam",
+        "excerpt": "posting and deleting the same content repeatedly"
+      },
+      "source": {
+        "title": "X 真实性政策",
+        "type": "平台原文",
+        "url": "https://help.x.com/en/rules-and-policies/authenticity",
+        "verified": "2026-12-24",
+        "published": "2025-04",
+        "effective": null
+      }
+    },
+    "X03": {
+      "version": "2026.12.24-1",
+      "as_of": "2026-12-24",
+      "status": "本版收录",
+      "rule": {
+        "id": "X03",
+        "scope": "twitter",
+        "stages": [
+          "copy"
+        ],
+        "kind": "禁止",
+        "categories": [],
+        "title": "滥用标签与无关回复",
+        "check": "大量无关标签、操纵热门讨论、借无关回复推广、活跃内容大多为无评论说明的重复外链等受限制。",
+        "advice": "合并首行、正文、话题后判断是否相关。没有统一标签数阈值，不将单个正常引用视为垃圾信息。",
+        "source": "xauth",
+        "section": "Content Spam",
+        "excerpt": "excessive, unrelated hashtags"
+      },
+      "source": {
+        "title": "X 真实性政策",
+        "type": "平台原文",
+        "url": "https://help.x.com/en/rules-and-policies/authenticity",
+        "verified": "2026-12-24",
+        "published": "2025-04",
+        "effective": null
+      }
+    },
+    "X04": {
+      "version": "2026.12.24-1",
+      "as_of": "2026-12-24",
+      "status": "本版收录",
+      "rule": {
+        "id": "X04",
+        "scope": "twitter",
+        "stages": [
+          "script",
+          "copy",
+          "account"
+        ],
+        "kind": "禁止",
+        "categories": [],
+        "title": "协同操纵互动",
+        "check": "组织交换赞、转帖、关注，付费虚增指标或滥用自动互动影响流量。",
+        "advice": "去除互刷安排，区分自然讨论和组织性操纵。不能直接套用视频号的互动条款。",
+        "source": "xauth",
+        "section": "Engagement Spam",
+        "excerpt": "coordinating to exchange engagement"
+      },
+      "source": {
+        "title": "X 真实性政策",
+        "type": "平台原文",
+        "url": "https://help.x.com/en/rules-and-policies/authenticity",
+        "verified": "2026-12-24",
+        "published": "2025-04",
+        "effective": null
+      }
+    },
+    "X05": {
+      "version": "2026.12.24-1",
+      "as_of": "2026-12-24",
+      "status": "本版收录",
+      "rule": {
+        "id": "X05",
+        "scope": "twitter",
+        "stages": [
+          "topic",
+          "script",
+          "visual"
+        ],
+        "kind": "禁止",
+        "categories": [
+          "ai",
+          "news"
+        ],
+        "title": "有害误导合成媒体",
+        "check": "不得欺骗性分享可能导致严重危害或公共混乱的伪造、篡改或脱离语境的媒体。",
+        "advice": "核实出处及真实程度，对模拟场景明示性质。普通 AI 工具实测本身不足以触发。",
+        "source": "xauth",
+        "section": "Synthetic and Manipulated Media",
+        "excerpt": "misleading media"
+      },
+      "source": {
+        "title": "X 真实性政策",
+        "type": "平台原文",
+        "url": "https://help.x.com/en/rules-and-policies/authenticity",
+        "verified": "2026-12-24",
+        "published": "2025-04",
+        "effective": null
+      }
+    },
+    "X06": {
+      "version": "2026.12.24-1",
+      "as_of": "2026-12-24",
+      "status": "本版收录",
+      "rule": {
+        "id": "X06",
+        "scope": "twitter",
+        "stages": [
+          "topic",
+          "script",
+          "copy",
+          "visual"
+        ],
+        "kind": "禁止",
+        "categories": [],
+        "title": "身份、隐私和人身安全",
+        "check": "禁止恶意冒充、未经许可曝光个人隐私、定向骚扰、仇恨攻击、煽动暴力及儿童性剥削。",
+        "advice": "先区分新闻转述、公共机构信息与个人隐私，保护当事人信息。",
+        "source": "xrules",
+        "section": "Safety、Authenticity",
+        "excerpt": "Private Information"
+      },
+      "source": {
+        "title": "X 规则",
+        "type": "平台原文",
+        "url": "https://help.x.com/en/rules-and-policies/x-rules",
+        "verified": "2026-12-24",
+        "published": null,
+        "effective": null
+      }
+    },
+    "X07": {
+      "version": "2026.12.24-1",
+      "as_of": "2026-12-24",
+      "status": "本版收录",
+      "rule": {
+        "id": "X07",
+        "scope": "twitter",
+        "stages": [
+          "topic",
+          "account"
+        ],
+        "kind": "限制推荐",
+        "categories": [],
+        "title": "可见和推荐是两件事",
+        "check": "有害或边缘攻击性内容、待审核疑似违规作品、近期违规或疑似垃圾账号可能不进入非关注推荐等场景。",
+        "advice": "区分作者主页可见、搜索、推荐和账号限制。播放量不足以证明处置。",
+        "source": "xreco",
+        "section": "Content / Accounts ineligible for recommendations",
+        "excerpt": "Accounts that are thought to be engaged in spammy behavior"
+      },
+      "source": {
+        "title": "X 推荐范围说明",
+        "type": "平台原文",
+        "url": "https://help.x.com/en/rules-and-policies/recommendations",
+        "verified": "2026-12-24",
+        "published": null,
+        "effective": null
+      }
+    },
+    "X08": {
+      "version": "2026.12.24-1",
+      "as_of": "2026-12-24",
+      "status": "本版收录",
+      "rule": {
+        "id": "X08",
+        "scope": "twitter",
+        "stages": [
+          "topic",
+          "script"
+        ],
+        "kind": "倡导",
+        "categories": [],
+        "title": "有效交流",
+        "check": "推荐系统使用兴趣、社交网络、观看和互动等多类信号，强调健康对话。",
+        "advice": "说明视频能解决的问题，提供必要的背景，不承诺某种格式必获推荐。",
+        "source": "xreco",
+        "section": "Recommending responsibly",
+        "excerpt": "healthy conversations"
+      },
+      "source": {
+        "title": "X 推荐范围说明",
+        "type": "平台原文",
+        "url": "https://help.x.com/en/rules-and-policies/recommendations",
+        "verified": "2026-12-24",
+        "published": null,
+        "effective": null
+      }
+    },
+    "X09": {
+      "version": "2026.12.24-1",
+      "as_of": "2026-12-24",
+      "status": "本版收录",
+      "rule": {
+        "id": "X09",
+        "scope": "twitter",
+        "stages": [
+          "copy",
+          "declaration"
+        ],
+        "kind": "必须",
+        "categories": [
+          "marketing"
+        ],
+        "title": "付费合作披露",
+        "check": "第三方品牌提供报酬或激励以推广产品或服务时，自然发布的合作帖必须打开 Paid Partnership，另查禁止行业。",
+        "advice": "确认利益关系和商品类别。单纯报道某家产品不证明存在合作。",
+        "source": "xpaid",
+        "section": "Rules for Paid Partnerships",
+        "excerpt": "Paid Partnership"
+      },
+      "source": {
+        "title": "X 付费合作政策",
+        "type": "平台原文",
+        "url": "https://help.x.com/en/rules-and-policies/paid-partnerships-policy",
+        "verified": "2026-12-24",
+        "published": null,
+        "effective": null
+      }
+    },
+    "X10": {
+      "version": "2026.12.24-1",
+      "as_of": "2026-12-24",
+      "status": "本版收录",
+      "rule": {
+        "id": "X10",
+        "scope": "twitter",
+        "stages": [
+          "declaration"
+        ],
+        "kind": "接口能力",
+        "categories": [
+          "ai"
+        ],
+        "title": "AI 媒体声明",
+        "check": "官方发帖接口有 made_with_ai 与 paid_partnership 两个独立字段。字段存在不等于所有 AI 辅助写作都有统一强制义务。",
+        "advice": "核对最终媒体与实际页面，含生成媒体时建议如实披露。不要推断使用网页还是接口。",
+        "source": "xpcreate",
+        "section": "请求体字段",
+        "excerpt": "Disclose that the tweet contains AI-generated media"
+      },
+      "source": {
+        "title": "X 官方发布接口字段",
+        "type": "官方接口",
+        "url": "https://docs.x.com/x-api/posts/create-post",
+        "verified": "2026-12-24",
+        "published": null,
+        "effective": null
+      }
+    },
+    "X11": {
+      "version": "2026.12.24-1",
+      "as_of": "2026-12-24",
+      "status": "本版收录",
+      "rule": {
+        "id": "X11",
+        "scope": "twitter",
+        "stages": [
+          "visual",
+          "declaration"
+        ],
+        "kind": "创收条件",
+        "categories": [
+          "ai",
+          "game"
+        ],
+        "title": "武装冲突模拟内容",
+        "check": "对适用 X 创收规则的账号，AI 生成的武装冲突内容须明确披露，逼真游戏模拟武装冲突也须标注合成。",
+        "advice": "核实是否属于该场景与创收范围，普通游戏开发讲解不自动适用。",
+        "source": "xmon",
+        "section": "Videos depicting armed conflict",
+        "excerpt": "realistic video game depictions of armed conflict"
+      },
+      "source": {
+        "title": "X 创作者变现标准",
+        "type": "平台原文",
+        "url": "https://help.x.com/en/rules-and-policies/content-monetization-standards",
+        "verified": "2026-12-24",
+        "published": null,
+        "effective": null
+      }
+    },
+    "X12": {
+      "version": "2026.12.24-1",
+      "as_of": "2026-12-24",
+      "status": "本版收录",
+      "rule": {
+        "id": "X12",
+        "scope": "twitter",
+        "stages": [
+          "account",
+          "appeal"
+        ],
+        "kind": "处置说明",
+        "categories": [],
+        "title": "限制范围与申诉",
+        "check": "可能移出推荐、搜索、时间线或下调回复。如果认为处置有误，可以申诉。",
+        "advice": "区分单帖触达和账号停用。有通知时保存完整通知和相关操作。",
+        "source": "xauth",
+        "section": "Restricting Reach、Appeals",
+        "excerpt": "Restricting Reach"
+      },
+      "source": {
+        "title": "X 真实性政策",
+        "type": "平台原文",
+        "url": "https://help.x.com/en/rules-and-policies/authenticity",
+        "verified": "2026-12-24",
+        "published": "2025-04",
+        "effective": null
+      }
+    },
+    "X13": {
+      "version": "2026.12.24-1",
+      "as_of": "2026-12-24",
+      "status": "本版收录",
+      "rule": {
+        "id": "X13",
+        "scope": "twitter",
+        "stages": [
+          "appeal"
+        ],
+        "kind": "处置说明",
+        "categories": [],
+        "title": "停用账号申诉入口",
+        "check": "完成页面要求后仍无法恢复且认为是误判时，用被停账号登录后从帮助页打开申诉。",
+        "advice": "提供真实时间线及证据，不虚构原因。",
+        "source": "xappeal",
+        "section": "File an appeal",
+        "excerpt": "File an appeal"
+      },
+      "source": {
+        "title": "X 账号停用申诉",
+        "type": "平台原文",
+        "url": "https://help.x.com/en/managing-your-account/suspended-x-accounts",
+        "verified": "2026-12-24",
+        "published": null,
+        "effective": null
+      }
+    },
+    "X14": {
+      "version": "2026.12.24-1",
+      "as_of": "2026-12-24",
+      "status": "本版收录",
+      "rule": {
+        "id": "X14",
+        "scope": "twitter",
+        "stages": [
+          "script",
+          "copy",
+          "visual"
+        ],
+        "kind": "禁止",
+        "categories": [
+          "news"
+        ],
+        "title": "脱离语境传播真实影像",
+        "check": "真实影像若被刻意配上误导性时间、地点、身份或出处，并可能引发广泛公共混乱、危害公共安全或造成严重伤害，也在管控范围。",
+        "advice": "核对影像语境及危害条件，不能将一般数字缺出处一律认定为 X 有害合成媒体。",
+        "source": "xauth",
+        "section": "Out-of-context",
+        "excerpt": "false or misleading context surrounding the source"
+      },
+      "source": {
+        "title": "X 真实性政策",
+        "type": "平台原文",
+        "url": "https://help.x.com/en/rules-and-policies/authenticity",
+        "verified": "2026-12-24",
+        "published": "2025-04",
+        "effective": null
+      }
+    },
+    "YT01": {
+      "version": "2026.12.24-1",
+      "as_of": "2026-12-24",
+      "status": "本版收录",
+      "rule": {
+        "id": "YT01",
+        "scope": "youtube",
+        "stages": [
+          "topic",
+          "script",
+          "copy"
+        ],
+        "kind": "禁止",
+        "categories": [],
+        "title": "误导性点击诱饵",
+        "check": "蓄意用标题、缩略图或说明承诺视频没有的内容，尤其拿片段冒充完整内容。",
+        "advice": "检查承诺是否兑现以及是否存在误导。限定样本、演示与可用产品有区别，不能从一句悬念直接推断恶意。",
+        "source": "ytsp",
+        "section": "恶意点击诱饵",
+        "excerpt": "恶意点击诱饵"
+      },
+      "source": {
+        "title": "YouTube 垃圾内容政策",
+        "type": "平台原文",
+        "url": "https://support.google.com/youtube/answer/2801973?hl=zh-Hans",
+        "verified": "2026-12-24",
+        "published": null,
+        "effective": null
+      }
+    },
+    "YT02": {
+      "version": "2026.12.24-1",
+      "as_of": "2026-12-24",
+      "status": "本版收录",
+      "rule": {
+        "id": "YT02",
+        "scope": "youtube",
+        "stages": [
+          "topic",
+          "account",
+          "visual"
+        ],
+        "kind": "禁止",
+        "categories": [
+          "ai"
+        ],
+        "title": "自动化或合成式批量制作",
+        "check": "使用 AI 或自动化大量散播高度相似的重复内容属于垃圾内容。测试工具或发布少数版本不能单独证明滥用。",
+        "advice": "需要同频道或协同频道的多条样本，比较独立观点、演示和画面。",
+        "source": "ytsp",
+        "section": "自动化或合成式批量制作",
+        "excerpt": "大量散播重复内容"
+      },
+      "source": {
+        "title": "YouTube 垃圾内容政策",
+        "type": "平台原文",
+        "url": "https://support.google.com/youtube/answer/2801973?hl=zh-Hans",
+        "verified": "2026-12-24",
+        "published": null,
+        "effective": null
+      }
+    },
+    "YT03": {
+      "version": "2026.12.24-1",
+      "as_of": "2026-12-24",
+      "status": "本版收录",
+      "rule": {
+        "id": "YT03",
+        "scope": "youtube",
+        "stages": [
+          "topic",
+          "script",
+          "visual"
+        ],
+        "kind": "禁止",
+        "categories": [],
+        "title": "缺少原创增量的搬运",
+        "check": "直接搬运其他网站或视频，未增加原创解说、教育价值或独特剪辑属于垃圾内容。",
+        "advice": "检查实际片段与新增解说。原创评论和素材许可是两项不同问题。",
+        "source": "ytsp",
+        "section": "搬运内容",
+        "excerpt": "未加入任何个人原创元素"
+      },
+      "source": {
+        "title": "YouTube 垃圾内容政策",
+        "type": "平台原文",
+        "url": "https://support.google.com/youtube/answer/2801973?hl=zh-Hans",
+        "verified": "2026-12-24",
+        "published": null,
+        "effective": null
+      }
+    },
+    "YT04": {
+      "version": "2026.12.24-1",
+      "as_of": "2026-12-24",
+      "status": "本版收录",
+      "rule": {
+        "id": "YT04",
+        "scope": "youtube",
+        "stages": [
+          "script",
+          "copy",
+          "account"
+        ],
+        "kind": "禁止",
+        "categories": [],
+        "title": "虚假互动与互订",
+        "check": "禁止机器人、强制或奖励诱导虚增互动及有组织互订互粉。可正常邀请点赞、评论、订阅。",
+        "advice": "判断有无交换条件和操纵目的，普通邀请本身不判违规。",
+        "source": "ytsp",
+        "section": "操纵互动、虚假互动",
+        "excerpt": "可以正常邀请观看者点赞、评论或订阅"
+      },
+      "source": {
+        "title": "YouTube 垃圾内容政策",
+        "type": "平台原文",
+        "url": "https://support.google.com/youtube/answer/2801973?hl=zh-Hans",
+        "verified": "2026-12-24",
+        "published": null,
+        "effective": null
+      }
+    },
+    "YT05": {
+      "version": "2026.12.24-1",
+      "as_of": "2026-12-24",
+      "status": "本版收录",
+      "rule": {
+        "id": "YT05",
+        "scope": "youtube",
+        "stages": [
+          "script",
+          "copy"
+        ],
+        "kind": "禁止",
+        "categories": [
+          "marketing",
+          "finance"
+        ],
+        "title": "导流骗局与诈骗",
+        "check": "唯一目的为把用户带离站内的诱饵、恶意网站、假客服、快速致富骗局等受禁。",
+        "advice": "区分可信引用和恶意诱骗，不把一切外链视为违规。",
+        "source": "ytsp",
+        "section": "平台外引流、诈骗",
+        "excerpt": "快速致富"
+      },
+      "source": {
+        "title": "YouTube 垃圾内容政策",
+        "type": "平台原文",
+        "url": "https://support.google.com/youtube/answer/2801973?hl=zh-Hans",
+        "verified": "2026-12-24",
+        "published": null,
+        "effective": null
+      }
+    },
+    "YT06": {
+      "version": "2026.12.24-1",
+      "as_of": "2026-12-24",
+      "status": "本版收录",
+      "rule": {
+        "id": "YT06",
+        "scope": "youtube",
+        "stages": [
+          "topic",
+          "script",
+          "visual"
+        ],
+        "kind": "风险提示",
+        "categories": [
+          "minors"
+        ],
+        "title": "暴力、危险与未成年人",
+        "check": "核查仇恨、伤害儿童、教唆危险活动、血腥暴力及色情。教育、纪实、科学、艺术语境有可能构成例外。",
+        "advice": "注明教育目的，避免以伤害画面吸睛。例外须结合成片，不能直接承诺豁免。",
+        "source": "ytcom",
+        "section": "敏感内容、暴力或危险内容、EDSA",
+        "excerpt": "EDSA"
+      },
+      "source": {
+        "title": "YouTube 社区准则",
+        "type": "平台原文",
+        "url": "https://support.google.com/youtube/answer/9288567?hl=zh-Hans",
+        "verified": "2026-12-24",
+        "published": null,
+        "effective": null
+      }
+    },
+    "YT07": {
+      "version": "2026.12.24-1",
+      "as_of": "2026-12-24",
+      "status": "本版收录",
+      "rule": {
+        "id": "YT07",
+        "scope": "youtube",
+        "stages": [
+          "topic",
+          "account",
+          "visual"
+        ],
+        "kind": "创收条件",
+        "categories": [],
+        "title": "模板化与重复使用",
+        "check": "重复、批量制作的内容可能失去频道创收资格，另有二次利用审核。不可把创收限制直接推成推荐处罚。",
+        "advice": "检查频道整体差异与教育、评论贡献，另查版权。",
+        "source": "ytmon",
+        "section": "2025 年 7 月 15 日说明",
+        "excerpt": "重复或批量制作"
+      },
+      "source": {
+        "title": "YouTube 频道创收政策",
+        "type": "平台原文",
+        "url": "https://support.google.com/youtube/answer/1311392?hl=zh-Hans",
+        "verified": "2026-12-24",
+        "published": null,
+        "effective": null
+      }
+    },
+    "YT08": {
+      "version": "2026.12.24-1",
+      "as_of": "2026-12-24",
+      "status": "本版收录",
+      "rule": {
+        "id": "YT08",
+        "scope": "youtube",
+        "stages": [
+          "account",
+          "appeal"
+        ],
+        "kind": "处置说明",
+        "categories": [],
+        "title": "广告状态与分发",
+        "check": "广告是否启用本身不决定推荐。话题热度、观众转移等也会改变流量。",
+        "advice": "先查具体处置通知及流量来源，再比较同主题观众反馈。",
+        "source": "ytalg",
+        "section": "广告创收状态、流量减少常见问题",
+        "excerpt": "长期满意度"
+      },
+      "source": {
+        "title": "YouTube 表现常见问题解答和问题排查",
+        "type": "平台原文",
+        "url": "https://support.google.com/youtube/answer/141805?hl=zh-Hans",
+        "verified": "2026-12-24",
+        "published": null,
+        "effective": null
+      }
+    },
+    "YT09": {
+      "version": "2026.12.24-1",
+      "as_of": "2026-12-24",
+      "status": "本版收录",
+      "rule": {
+        "id": "YT09",
+        "scope": "youtube",
+        "stages": [
+          "script",
+          "visual",
+          "declaration"
+        ],
+        "kind": "必须",
+        "categories": [
+          "ai"
+        ],
+        "title": "AI 使用披露",
+        "check": "让真人显得说了未说的话、实质改动真实事件或地点、生成逼真未发生场景、AI 生成音乐等按官方要求披露。仅披露不限制受众或创收。",
+        "advice": "在工作室的 AI 使用情况中据实回答。仿真人声或通用合成配音不能只凭文字一概选否，先确认声音与写实程度。",
+        "source": "ytai",
+        "section": "披露情形、示例和风险",
+        "excerpt": "仅披露 AI 内容不会限制视频的观众群"
+      },
+      "source": {
+        "title": "YouTube 披露生成式 AI 内容的使用情况",
+        "type": "平台原文",
+        "url": "https://support.google.com/youtube/answer/14328491?hl=zh-Hans",
+        "verified": "2026-12-24",
+        "published": null,
+        "effective": null
+      }
+    },
+    "YT10": {
+      "version": "2026.12.24-1",
+      "as_of": "2026-12-24",
+      "status": "本版收录",
+      "rule": {
+        "id": "YT10",
+        "scope": "youtube",
+        "stages": [
+          "script",
+          "declaration"
+        ],
+        "kind": "例外说明",
+        "categories": [
+          "ai"
+        ],
+        "title": "辅助创作与本人声音",
+        "check": "仅用 AI 改大纲、脚本、标题、缩略图、做字幕或克隆本人声音旁白，及非写实动画，在无需披露示例内。",
+        "advice": "仍核查是否同时存在写实合成或生成音乐。该例外不适用于其他平台。",
+        "source": "ytai",
+        "section": "展开“无需披露”示例",
+        "excerpt": null
+      },
+      "source": {
+        "title": "YouTube 披露生成式 AI 内容的使用情况",
+        "type": "平台原文",
+        "url": "https://support.google.com/youtube/answer/14328491?hl=zh-Hans",
+        "verified": "2026-12-24",
+        "published": null,
+        "effective": null
+      }
+    },
+    "YT11": {
+      "version": "2026.12.24-1",
+      "as_of": "2026-12-24",
+      "status": "本版收录",
+      "rule": {
+        "id": "YT11",
+        "scope": "youtube",
+        "stages": [
+          "copy",
+          "declaration"
+        ],
+        "kind": "必须",
+        "categories": [
+          "marketing"
+        ],
+        "title": "付费宣传",
+        "check": "有受偿产品植入、代言、赞助等关系时须勾选付费宣传。",
+        "advice": "确认实际商业关系，不从产品名称推定赞助。与 AI 披露分开处理。",
+        "source": "ytpaid",
+        "section": "付费宣传声明",
+        "excerpt": "必须在视频详细信息中选中付费宣传内容复选框"
+      },
+      "source": {
+        "title": "YouTube 付费产品植入、赞助和代言",
+        "type": "平台原文",
+        "url": "https://support.google.com/youtube/answer/154235?hl=zh-Hans",
+        "verified": "2026-12-24",
+        "published": null,
+        "effective": null
+      }
+    },
+    "YT12": {
+      "version": "2026.12.24-1",
+      "as_of": "2026-12-24",
+      "status": "本版收录",
+      "rule": {
+        "id": "YT12",
+        "scope": "youtube",
+        "stages": [
+          "topic",
+          "declaration"
+        ],
+        "kind": "必须",
+        "categories": [
+          "minors"
+        ],
+        "title": "儿童受众",
+        "check": "每条视频须准确声明是否面向儿童。考虑实际目标受众及演员、活动、故事等因素。",
+        "advice": "动画、游戏、适合全年龄都不能单独决定。核对受众后再选。",
+        "source": "ytkids",
+        "section": "面向儿童标准",
+        "excerpt": "必须指明自己的视频是否属于面向儿童的内容"
+      },
+      "source": {
+        "title": "YouTube 确定您的内容是否面向儿童",
+        "type": "平台原文",
+        "url": "https://support.google.com/youtube/answer/9528076?hl=zh-Hans",
+        "verified": "2026-12-24",
+        "published": null,
+        "effective": null
+      }
+    },
+    "YT13": {
+      "version": "2026.12.24-1",
+      "as_of": "2026-12-24",
+      "status": "本版收录",
+      "rule": {
+        "id": "YT13",
+        "scope": "youtube",
+        "stages": [
+          "appeal"
+        ],
+        "kind": "处置说明",
+        "categories": [],
+        "title": "警示申诉",
+        "check": "警告或警示可在 6 个月内申诉，内容移除最长 1 年，版权另走对应流程。删除视频不能消除警示且会影响申诉。",
+        "advice": "先核对工作室通知和具体政策，保留视频证据后再决定怎么处理。",
+        "source": "ytapp",
+        "section": "申诉说明",
+        "excerpt": "删除相关视频并不能消除警示"
+      },
+      "source": {
+        "title": "YouTube 社区准则警示或视频移除申诉",
+        "type": "平台原文",
+        "url": "https://support.google.com/youtube/answer/185111?hl=zh-Hans",
+        "verified": "2026-12-24",
+        "published": null,
+        "effective": null
+      }
+    }
+  }
+}

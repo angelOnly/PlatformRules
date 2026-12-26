@@ -1,0 +1,15 @@
+{
+  "name": "creatorbrain",
+  "version": "1.1.0",
+  "description": "在工作副本整理运营资料、更新知识原稿并校验本地索引。查询端点由本机 Codex 单独配置。",
+  "interface": {
+    "displayName": "CreatorBrain",
+    "shortDescription": "创作者知识库与运营手册",
+    "category": "Productivity",
+    "capabilities": [
+      "Read",
+      "Write"
+    ]
+  },
+  "skills": "./skills/"
+}

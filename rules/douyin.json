@@ -1,0 +1,261 @@
+[
+  {
+    "id": "DY01",
+    "scope": "douyin",
+    "stages": [
+      "topic",
+      "script",
+      "copy"
+    ],
+    "kind": "禁止",
+    "categories": [],
+    "title": "谣言与虚假热点",
+    "check": "不得把未经证实的社会热点消息加工为确定事实，或用合成材料制造虚假新闻。",
+    "advice": "区分假设标题、转述和作者结论。把可证实的事实与推测分开，标注材料日期。",
+    "source": "dy2",
+    "section": "第 21 条",
+    "excerpt": "编造或者传播未经证实的信息"
+  },
+  {
+    "id": "DY02",
+    "scope": "douyin",
+    "stages": [
+      "script",
+      "copy",
+      "visual"
+    ],
+    "kind": "禁止",
+    "categories": [],
+    "title": "夸张标题严重偏离内容",
+    "check": "标题作无条件承诺而正文仅有局部测试，严重不符时有违规风险。疑问句仍要检查实际承诺。",
+    "advice": "将样本范围和限定条件写回标题，不能只靠末尾免责声明。",
+    "source": "dyagr2",
+    "section": "内容发布规范",
+    "excerpt": "使用夸张标题，内容与标题严重不符的"
+  },
+  {
+    "id": "DY03",
+    "scope": "douyin",
+    "stages": [
+      "topic",
+      "script",
+      "visual"
+    ],
+    "kind": "倡导",
+    "categories": [],
+    "title": "清晰完整的原创内容",
+    "check": "平台鼓励原创、有实质内容的讲解，建议减少拼接网络图片和粗劣特效。",
+    "advice": "用本人演示、方法比较或可复核例子替代无关素材。未见成片不能判断画质或模板化。",
+    "source": "dy2",
+    "section": "平台倡导第 2、3、7 项",
+    "excerpt": "鼓励原创、优质的内容"
+  },
+  {
+    "id": "DY04",
+    "scope": "douyin",
+    "stages": [
+      "script",
+      "copy",
+      "visual"
+    ],
+    "kind": "禁止",
+    "categories": [
+      "marketing"
+    ],
+    "title": "未经许可的商业导流",
+    "check": "核对推广二维码、站外账号、其他平台水印和标志是否在引导跳转，尤其是未获许可的商业推广或危险去向。",
+    "advice": "独立检查口播、封面、简介、评论。工具名和正常资料引用本身不足以认定导流。",
+    "source": "dy2",
+    "section": "第 34 条",
+    "excerpt": "未经平台许可发布带有商业推广性质的活动链接、二维码"
+  },
+  {
+    "id": "DY05",
+    "scope": "douyin",
+    "stages": [
+      "topic",
+      "script",
+      "copy"
+    ],
+    "kind": "禁止",
+    "categories": [
+      "marketing",
+      "technology"
+    ],
+    "title": "夸大产品宣传",
+    "check": "营销中不得虚构性能、销量、用户评价或用标题党引战。无商业宣传语境时不能套用本条判普通评论。",
+    "advice": "展示实测环境，给出测量口径。不得将一个子任务的提速写成整个业务提速。",
+    "source": "dy2",
+    "section": "第 33 条",
+    "excerpt": "虚假或者引人误解的商业宣传"
+  },
+  {
+    "id": "DY06",
+    "scope": "douyin",
+    "stages": [
+      "topic",
+      "script",
+      "copy"
+    ],
+    "kind": "禁止",
+    "categories": [
+      "finance",
+      "health"
+    ],
+    "title": "资质与收益承诺",
+    "check": "无相应资质或认证涉及医疗、金融专业服务，或虚构收益和快速致富骗局，存在明文限制。",
+    "advice": "核实服务资质及推广目的，区分公共新闻报道和提供个体投资服务。",
+    "source": "dy2",
+    "section": "第 33、35 条",
+    "excerpt": "不具有相关资质证照"
+  },
+  {
+    "id": "DY07",
+    "scope": "douyin",
+    "stages": [
+      "script",
+      "copy",
+      "account"
+    ],
+    "kind": "禁止",
+    "categories": [],
+    "title": "作弊与诱骗",
+    "check": "禁止刷量、欺骗用户互动，或批量重复发垃圾信息诱导站外点击。",
+    "advice": "核查交换条件、欺骗手段和批量行为。不要把真诚征询意见一概当刷量。",
+    "source": "dy2",
+    "section": "第 32、35 条",
+    "excerpt": "骗取虚假互动"
+  },
+  {
+    "id": "DY08",
+    "scope": "douyin",
+    "stages": [
+      "script",
+      "visual"
+    ],
+    "kind": "禁止",
+    "categories": [],
+    "title": "素材侵权",
+    "check": "未经许可且无法律依据使用他人作品并侵害权利的内容受处置。",
+    "advice": "核实素材和配乐权利范围，保留授权。提及作品名不等于使用作品。",
+    "source": "dy2",
+    "section": "第 25 条",
+    "excerpt": "不应上传侵犯他人知识产权的作品"
+  },
+  {
+    "id": "DY09",
+    "scope": "douyin",
+    "stages": [
+      "script",
+      "visual",
+      "declaration"
+    ],
+    "kind": "必须",
+    "categories": [
+      "ai"
+    ],
+    "title": "主动声明 AI",
+    "check": "使用平台 AI 特效或第三方工具生成并发布的视频、图片、文本、音频需声明。仅凭稿件谈论 AI 无法判断制作方式。",
+    "advice": "在作品声明选择“内容由AI生成”或当前同义选项。核对实际发布成品，不能只在简介写标签。",
+    "source": "dyaiex",
+    "section": "创作者主动添加标识指引、常见问题",
+    "excerpt": "使用AIGC技术辅助创作本身不违反平台规则"
+  },
+  {
+    "id": "DY10",
+    "scope": "douyin",
+    "stages": [
+      "account"
+    ],
+    "kind": "禁止",
+    "categories": [],
+    "title": "未授权工具干扰服务",
+    "check": "不得用插件、自动化程序等干扰抖音或违规接入和收集、处理平台信息。",
+    "advice": "核对工具授权范围与实际动作。此项需要操作记录，口播提及脚本不构成操作证据。",
+    "source": "dyagr2",
+    "section": "第 5.1 条",
+    "excerpt": "使用任何自动化程序、软件或类似工具接入抖音"
+  },
+  {
+    "id": "DY11",
+    "scope": "douyin",
+    "stages": [
+      "topic",
+      "script",
+      "visual"
+    ],
+    "kind": "禁止",
+    "categories": [
+      "minors"
+    ],
+    "title": "人身权益与危险内容",
+    "check": "重点排查煽动暴力、危险模仿、网络暴力、泄露隐私、色情及伤害未成年人等情形。",
+    "advice": "区分警示教育和教唆，去除可识别隐私及不必要的刺激画面。",
+    "source": "dy2",
+    "section": "第 1、9 至 20、26 至 31 条",
+    "excerpt": "侵犯隐私与个人信息"
+  },
+  {
+    "id": "DY12",
+    "scope": "douyin",
+    "stages": [
+      "account",
+      "appeal"
+    ],
+    "kind": "治理案例",
+    "categories": [
+      "marketing"
+    ],
+    "title": "恶意营销的推荐风险",
+    "check": "造谣、侮辱贬损、商业诋毁类营销有减少推荐、下架及账号限制的公开报道。",
+    "advice": "核对具体处罚通知，不能由一次播放下滑反推账号被罚。",
+    "source": "dynew",
+    "section": "2026 年 8 月报道",
+    "excerpt": "内容减少推荐"
+  },
+  {
+    "id": "DY13",
+    "scope": "douyin",
+    "stages": [
+      "appeal"
+    ],
+    "kind": "处置说明",
+    "categories": [],
+    "title": "侵权申诉",
+    "check": "收到侵权投诉处理且有异议时，按应用通知提交不侵权声明及权利证明。",
+    "advice": "保留工程、原始素材、许可和处置通知，本条针对侵权争议。",
+    "source": "dyagr2",
+    "section": "第 6.2 条",
+    "excerpt": "提交不侵权声明"
+  },
+  {
+    "id": "EXP01",
+    "scope": "douyin",
+    "stages": [
+      "experience"
+    ],
+    "kind": "经验",
+    "categories": [],
+    "title": "推荐流量结构",
+    "check": "创作者以主页和推荐页的流量结构定位异常，原帖的时间和比例属于个人经验。",
+    "advice": "只用作自查线索，不使用固定播放阈值。",
+    "source": "a1",
+    "section": "生财个案·数据排查"
+  },
+  {
+    "id": "EXP02",
+    "scope": "douyin",
+    "stages": [
+      "experience"
+    ],
+    "kind": "经验",
+    "categories": [
+      "ai"
+    ],
+    "title": "模板与实操",
+    "check": "作者回顾数字人配模板和改用实操录屏后的差异。未控制题材、账号等变量。",
+    "advice": "不推断数字人一律受罚或录屏保证恢复。",
+    "source": "a3",
+    "section": "生财收录公众号·个人经验"
+  }
+]

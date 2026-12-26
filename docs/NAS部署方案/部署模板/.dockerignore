@@ -1,0 +1,27 @@
+# 真实配置、SQLite 与运行数据由 NAS 提供。
+**/.env
+**/.env.*
+config.yml
+config.yaml
+backend/config.yml
+backend/config.yaml
+**/*.db
+**/*.db-*
+**/*.sqlite
+**/*.sqlite-*
+**/*.sqlite3
+**/*.sqlite3-*
+data/
+backend/data/
+logs/
+backend/logs/
+
+# 排除仓库元数据、本机环境和生成物。
+.git
+**/.venv
+**/venv
+**/__pycache__
+**/*.py[cod]
+**/.pytest_cache
+**/node_modules
+**/dist

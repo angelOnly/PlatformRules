@@ -1,0 +1,275 @@
+[
+  {
+    "id": "WX01",
+    "scope": "shipinhao",
+    "stages": [
+      "script",
+      "copy"
+    ],
+    "kind": "禁止",
+    "categories": [],
+    "title": "奖励或胁迫换互动",
+    "check": "将资料、抽奖机会等好处与点赞、关注、转发、评论绑定，或用诅咒和道德胁迫促互动。",
+    "advice": "解除领奖条件。区分无奖励的正常问题、案例引述、反面提醒和作者本人发出的邀请。",
+    "source": "wx",
+    "section": "4.4.1 至 4.4.2",
+    "excerpt": "利诱用户进行分享、关注、点赞和评论"
+  },
+  {
+    "id": "WX02",
+    "scope": "shipinhao",
+    "stages": [
+      "script",
+      "copy",
+      "visual"
+    ],
+    "kind": "禁止",
+    "categories": [],
+    "title": "题文、链接与内容不符",
+    "check": "核对标题、简介、话题、配音和实际内容，防止故意隐藏关键信息、诱导观看或链接无关。",
+    "advice": "展示承诺的结果与限制，核对已选短版。简介补充有依据的背景事实，不必逐字出现在口播中。",
+    "source": "wx",
+    "section": "5.11 及子项",
+    "excerpt": "视频配音与画面不相关"
+  },
+  {
+    "id": "WX03",
+    "scope": "shipinhao",
+    "stages": [
+      "copy",
+      "visual"
+    ],
+    "kind": "禁止",
+    "categories": [],
+    "title": "虚假悬念",
+    "check": "开头或标题承诺的结果全片未呈现，或故意截断引导去链接看完整版。",
+    "advice": "确认观众能在本条看到核心答案。正常设问并在后文回答不适用。",
+    "source": "wxc",
+    "section": "6.4、6.5、8.4",
+    "excerpt": "视频提示事情有下文，但最终没有揭晓结果"
+  },
+  {
+    "id": "WX04",
+    "scope": "shipinhao",
+    "stages": [
+      "script",
+      "account",
+      "visual"
+    ],
+    "kind": "禁止",
+    "categories": [],
+    "title": "批量同质化编造",
+    "check": "批量用近似情节、文案和元素编造内容，可能侵权、骚扰或降低体验。",
+    "advice": "须有多条作品的对比证据。统一片头或栏目风格不能独立证明。",
+    "source": "wx",
+    "section": "5.12",
+    "excerpt": "编造的同质化内容"
+  },
+  {
+    "id": "WX05",
+    "scope": "shipinhao",
+    "stages": [
+      "visual"
+    ],
+    "kind": "限制推荐",
+    "categories": [],
+    "title": "低质制作",
+    "check": "轮播大字、简单拼凑、模糊黑边、音画无关、片段重复、过度剪裁等列入低质范围。平台可减少推荐。",
+    "advice": "核实画面、声音和字幕。仅有脚本时标记未检查，不据此判低质。",
+    "source": "wx",
+    "section": "5.14.1 至 5.14.3、6.1",
+    "excerpt": "采用轮播文字、大字覆盖、简单拼凑内容"
+  },
+  {
+    "id": "WX06",
+    "scope": "shipinhao",
+    "stages": [
+      "topic",
+      "script",
+      "copy"
+    ],
+    "kind": "限制推荐",
+    "categories": [
+      "news"
+    ],
+    "title": "过时新闻",
+    "check": "严重超过时效的新闻或事件可按低质处理。没有统一的过期天数。",
+    "advice": "标注事件时间和截至日期，补查最新进展。以历史复盘为目的需交代回顾语境。",
+    "source": "wx",
+    "section": "5.14.4、6.1",
+    "excerpt": "新闻或事件已严重超过时效"
+  },
+  {
+    "id": "WX07",
+    "scope": "shipinhao",
+    "stages": [
+      "script",
+      "copy",
+      "visual"
+    ],
+    "kind": "禁止",
+    "categories": [
+      "marketing"
+    ],
+    "title": "风险导流",
+    "check": "核对站外账号、链接、二维码、联系方式和跨站搜索话术是否在引导站外流转或带来欺诈风险。",
+    "advice": "区分软件演示、媒体归属、公开投诉电话与索取个人联系方式、站外引流。",
+    "source": "wxc",
+    "section": "13.2、13.3",
+    "excerpt": "引流到视频号外平台，风险不可控"
+  },
+  {
+    "id": "WX08",
+    "scope": "shipinhao",
+    "stages": [
+      "topic",
+      "script",
+      "copy"
+    ],
+    "kind": "禁止",
+    "categories": [
+      "marketing",
+      "finance",
+      "health"
+    ],
+    "title": "营销、荐股及医疗科普",
+    "check": "禁止无许可荐股、欺骗宣传、不可识别广告、夸大疗效或以医疗科普引流。",
+    "advice": "查资质、利益关系及证据。一般食品安全新闻不直接等同个体诊疗。",
+    "source": "wx",
+    "section": "4.6、5.15 至 5.20",
+    "excerpt": "广告不具有可识别性"
+  },
+  {
+    "id": "WX09",
+    "scope": "shipinhao",
+    "stages": [
+      "topic",
+      "script",
+      "copy",
+      "visual"
+    ],
+    "kind": "禁止",
+    "categories": [],
+    "title": "谣言、侵权及伤害",
+    "check": "不得传播不实信息、侵害隐私或知识产权、攻击他人、伤害未成年人或发布严重不适内容。",
+    "advice": "对涉案人区分报道、调查与判决，检查素材权利及匿名化。",
+    "source": "wx",
+    "section": "4.10、5.3 至 5.9",
+    "excerpt": "不实的信息"
+  },
+  {
+    "id": "WX10",
+    "scope": "shipinhao",
+    "stages": [
+      "account"
+    ],
+    "kind": "禁止",
+    "categories": [],
+    "title": "未许可第三方接入及刷量",
+    "check": "未经微信书面许可使用插件、外挂或第三方工具接入微信相关系统，或非正常获取互动数据。",
+    "advice": "另核对账号实际流程和授权，不根据讲稿推断账号违规。",
+    "source": "wx",
+    "section": "4.3、4.5",
+    "excerpt": "未经微信书面许可"
+  },
+  {
+    "id": "WX11",
+    "scope": "shipinhao",
+    "stages": [
+      "declaration",
+      "visual"
+    ],
+    "kind": "必须",
+    "categories": [],
+    "title": "独立判断原创资格",
+    "check": "声明原创要核实独立创作、画面、声音、脚本、文案版权和站内相似作品。简单二创、以公开时事新闻为主体、营销宣传、非独家授权等不得声明原创。",
+    "advice": "有自写解说不代表已具备声明资格。核对实质贡献、授权范围及作品归属，不确定时不预勾。",
+    "source": "wxorig",
+    "section": "第 2 部分",
+    "excerpt": "如下情形不得声明原创"
+  },
+  {
+    "id": "WX12",
+    "scope": "shipinhao",
+    "stages": [
+      "visual",
+      "declaration"
+    ],
+    "kind": "必须",
+    "categories": [
+      "ai"
+    ],
+    "title": "合成事件必须可辨",
+    "check": "用 AI 或特效模拟事故、战争等，未明确标识易被误当真实发生的事件。",
+    "advice": "按平台功能标注 AI，并清楚提示模拟情境。原创与 AI 分别判断。",
+    "source": "wxc",
+    "section": "第 9 类",
+    "excerpt": "未明确标识是技术合成"
+  },
+  {
+    "id": "WX13",
+    "scope": "shipinhao",
+    "stages": [
+      "appeal"
+    ],
+    "kind": "处置说明",
+    "categories": [],
+    "title": "处置与反馈",
+    "check": "平台可减少推荐、删除或限制服务。对处理有异议可按页面提示申诉。",
+    "advice": "保留原始视频和证据，在视频号创作者中心的创作者服务、帮助与反馈入口说明争议。",
+    "source": "wx",
+    "section": "6.1、7.3",
+    "excerpt": "采取减少推荐、删除内容"
+  },
+  {
+    "id": "WX14",
+    "scope": "shipinhao",
+    "stages": [
+      "topic",
+      "script"
+    ],
+    "kind": "倡导",
+    "categories": [],
+    "title": "诚实分享有价值信息",
+    "check": "真实使用，不故意误导，不干扰用户或操纵平台数据。",
+    "advice": "优先展示可复核过程，说明限制与尚无结论的部分。",
+    "source": "wx",
+    "section": "一、原则",
+    "excerpt": "分享好的内容"
+  },
+  {
+    "id": "WX15",
+    "scope": "shipinhao",
+    "stages": [
+      "topic",
+      "script",
+      "copy"
+    ],
+    "kind": "禁止",
+    "categories": [
+      "news"
+    ],
+    "title": "误导性信息和公众恐慌",
+    "check": "对热点隐去关键条件、歪曲事实引起错解，或把局部风险夸大为普遍危险引发恐慌，属于重点风险。",
+    "advice": "保留涉事范围、截至时间和调查状态，不能把总出货量写成已证实的问题产品量。",
+    "source": "wx",
+    "section": "5.4.3、5.5.3",
+    "excerpt": "歪曲事件具体信息和情况"
+  },
+  {
+    "id": "WX16",
+    "scope": "shipinhao",
+    "stages": [
+      "script",
+      "visual"
+    ],
+    "kind": "禁止",
+    "categories": [],
+    "title": "未经许可的搬运与侵权",
+    "check": "侵权的洗稿、搬运和仅靠裁切、镜像、改色等基础编辑挪用他人作品受禁止。",
+    "advice": "核查每段来源、许可或其他使用依据，不能仅凭口播能读出出处就通过视听版权项。",
+    "source": "wxc",
+    "section": "2.2.1",
+    "excerpt": "未经允许搬运他人作品"
+  }
+]

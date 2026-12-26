@@ -1,0 +1,27 @@
+name: my-app
+
+services:
+  web:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    # 从 Git 更新 Stack 时，使用当前检出的源码重建镜像。
+    pull_policy: build
+    ports:
+      - "18000:8000"
+    volumes:
+      # 改成项目在 NAS 上的固定目录。SQLite 及下载文件都写入 /app/data。
+      - /home/jzb/docker/my-app/data:/app/data
+      - type: bind
+        source: /home/jzb/docker/my-app/config.yml
+        target: /app/config.yml
+        read_only: true
+        bind:
+          create_host_path: false
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "python", "-c", "from urllib.request import urlopen; urlopen('http://127.0.0.1:8000/health', timeout=5).close()"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 10s

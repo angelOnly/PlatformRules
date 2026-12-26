@@ -1,0 +1,274 @@
+[
+  {
+    "id": "BI01",
+    "scope": "bilibili",
+    "stages": [
+      "topic",
+      "script"
+    ],
+    "kind": "倡导",
+    "categories": [],
+    "title": "真实表达与创新",
+    "check": "鼓励基于真实信息表达观点，杜绝抄袭捏造，尊重不同观点，不引战。",
+    "advice": "用透明的实验过程或独立分析说明结论与不确定性。",
+    "source": "bi",
+    "section": "认真创作、友善交流、拥抱创新",
+    "excerpt": "基于真实的信息表达观点"
+  },
+  {
+    "id": "BI02",
+    "scope": "bilibili",
+    "stages": [
+      "topic",
+      "script",
+      "copy"
+    ],
+    "kind": "禁止",
+    "categories": [],
+    "title": "违背科学与真实性",
+    "check": "禁止杜撰、拼凑不实谣言、伪装机构和传播违背科学常识的内容。",
+    "advice": "有争议的数字先核实来源、版本和统计口径。证据不足时标为待核实，反驳的例句不可脱离语境。",
+    "source": "bfact",
+    "section": "错误和不实谣言",
+    "excerpt": "禁止发布和散播与事实相悖的"
+  },
+  {
+    "id": "BI03",
+    "scope": "bilibili",
+    "stages": [
+      "copy",
+      "visual"
+    ],
+    "kind": "限制推荐",
+    "categories": [],
+    "title": "封面标题误导",
+    "check": "标题封面无关、断章取义、刻意隐瞒制造信息差、不可验证的夸张描述或黑屏模糊，可被限制传播。",
+    "advice": "把标题作为独立承诺来对照正文。假设性句子被单独用作标题需要重新判断。",
+    "source": "bil",
+    "section": "第 1 项",
+    "excerpt": "限制内容传播"
+  },
+  {
+    "id": "BI04",
+    "scope": "bilibili",
+    "stages": [
+      "visual"
+    ],
+    "kind": "限制推荐",
+    "categories": [],
+    "title": "低质制作",
+    "check": "多重无关水印、画面受遮挡、声音质量差、音画不同步、无意义重复等可限制传播。",
+    "advice": "对照实际成片抽查相同片段和音轨，单凭文字不下视觉结论。",
+    "source": "bil",
+    "section": "第 2 项",
+    "excerpt": "同样内容片段多次无意义重复"
+  },
+  {
+    "id": "BI05",
+    "scope": "bilibili",
+    "stages": [
+      "visual",
+      "account"
+    ],
+    "kind": "限制推荐",
+    "categories": [],
+    "title": "站内撞车及重复投稿",
+    "check": "与站内作品音画高度重合，或较晚重复上传同一视频，可能限制传播。仅换滤镜、声音、片头、字幕模板通常不够。",
+    "advice": "核查站内原稿与时间，原作者误判可走稿件撞车申诉。跨站发本人原创不自动等于站内撞车。",
+    "source": "bid",
+    "section": "第 1 至 3 项",
+    "excerpt": "重复视频也将会被限制内容传播"
+  },
+  {
+    "id": "BI06",
+    "scope": "bilibili",
+    "stages": [
+      "visual",
+      "declaration"
+    ],
+    "kind": "必须",
+    "categories": [],
+    "title": "自制与转载",
+    "check": "须核实原创表达、实际加工和授权。单纯搬运、仅换顺序、纯录播他人作品或仅加无授权翻译字幕不能冒充自制。",
+    "advice": "分开判断投稿类型与版权许可。转载仍需权利依据，填写来源。",
+    "source": "bior",
+    "section": "投稿类型错误",
+    "excerpt": "使用转载内容冒充自制是严重违规行为"
+  },
+  {
+    "id": "BI07",
+    "scope": "bilibili",
+    "stages": [
+      "copy"
+    ],
+    "kind": "禁止",
+    "categories": [],
+    "title": "无关话题",
+    "check": "标签应对应作品涉及的人物、事件、概念或属性，不填无意义和不相关标签。",
+    "advice": "逐一核对话题与视频的关联。无需为凑数添加标签。",
+    "source": "btag",
+    "section": "标签规范",
+    "excerpt": "请不要填写与内容不相关或者无意义的标签内容"
+  },
+  {
+    "id": "BI08",
+    "scope": "bilibili",
+    "stages": [
+      "script",
+      "visual",
+      "declaration"
+    ],
+    "kind": "必须",
+    "categories": [
+      "ai"
+    ],
+    "title": "含 AI 生成内容",
+    "check": "成片含 AI 画面、配音、合成音乐或生成特效要主动添加 AI 声明。平台明确主动标识本身不影响流量分发。",
+    "advice": "核对声音和画面。由平台检测后辅助标识的，平台可视误导和不良影响等情况限流。被误标时可提交证明复核。",
+    "source": "bia",
+    "section": "第 5 项",
+    "excerpt": "不影响流量分发"
+  },
+  {
+    "id": "BI09",
+    "scope": "bilibili",
+    "stages": [
+      "script",
+      "declaration"
+    ],
+    "kind": "必须",
+    "categories": [],
+    "title": "观点和信息来源",
+    "check": "针对时事政治、社会热点或专业问题发表评论时，添加“个人观点，仅供参考”。时事、公共政策、社会事件需交代相关时间、地点或参考信源。",
+    "advice": "把事实、援引、推测和观点分开。若还涉及 AI 等多重声明，核对可选项再决定。",
+    "source": "bia",
+    "section": "第 2、4 项",
+    "excerpt": "个人观点，仅供参考"
+  },
+  {
+    "id": "BI10",
+    "scope": "bilibili",
+    "stages": [
+      "copy",
+      "declaration"
+    ],
+    "kind": "必须",
+    "categories": [
+      "marketing"
+    ],
+    "title": "购买推荐或链接分享",
+    "check": "含有商品、服务购买推荐或链接分享，核对“内容含营销信息”声明，不能只看是否收钱。",
+    "advice": "检查简介、置顶评论和平台实际提示。仅提及品牌不能推出收了赞助。",
+    "source": "bia",
+    "section": "第 3 项",
+    "excerpt": "内容含营销信息"
+  },
+  {
+    "id": "BI11",
+    "scope": "bilibili",
+    "stages": [
+      "visual",
+      "declaration"
+    ],
+    "kind": "必须",
+    "categories": [],
+    "title": "虚构演绎",
+    "check": "通过剧本、策划表演的虚构情节短剧等需选择含虚构演绎内容。",
+    "advice": "分辨讲解中的假设类比和伪装为真实事件的表演。",
+    "source": "bia",
+    "section": "第 1 项",
+    "excerpt": "含虚构演绎内容"
+  },
+  {
+    "id": "BI12",
+    "scope": "bilibili",
+    "stages": [
+      "topic",
+      "script",
+      "visual"
+    ],
+    "kind": "禁止",
+    "categories": [
+      "ai"
+    ],
+    "title": "AI 仿冒、侵权与造假",
+    "check": "严禁 AI 假新闻、伪造官方身份及未经许可仿冒他人形象、声音、作品等侵权行为。",
+    "advice": "检查授权，不拿虚构画面冒充现场。",
+    "source": "bianti",
+    "section": "虚假信息与侵权内容治理",
+    "excerpt": "禁止未经授权使用AI技术复制"
+  },
+  {
+    "id": "BI13",
+    "scope": "bilibili",
+    "stages": [
+      "appeal"
+    ],
+    "kind": "处置说明",
+    "categories": [],
+    "title": "处置与取证",
+    "check": "限制传播、删除下线、提醒标识等后果不同。被删除的内容平台仅保留 15 天，此为留存时间。",
+    "advice": "及时保存证据，核实原因后再改，勿原样重发。不能把留存期写成申诉时限。",
+    "source": "bipen",
+    "section": "第 1、2 项",
+    "excerpt": "只保留15天"
+  },
+  {
+    "id": "BI14",
+    "scope": "bilibili",
+    "stages": [
+      "topic",
+      "script",
+      "copy"
+    ],
+    "kind": "禁止",
+    "categories": [
+      "technology",
+      "news"
+    ],
+    "title": "比较口径和因果关系",
+    "check": "将局部结果当总体、乱赋因果、曲解科学原理、虚构权威或写错重要数据与时间等，可能被限制传播。",
+    "advice": "核对版本、样本、指标和分母。两种评分方法的差值不能当成两家模型的成绩差。未查到依据不等于已证伪。",
+    "source": "bfact",
+    "section": "第 1 项（4）（6）（10）（11）",
+    "excerpt": "乱赋因果、以偏概全"
+  },
+  {
+    "id": "BI15",
+    "scope": "bilibili",
+    "stages": [
+      "topic",
+      "script"
+    ],
+    "kind": "必须",
+    "categories": [
+      "news",
+      "finance",
+      "health"
+    ],
+    "title": "专业领域资质",
+    "check": "涉及财经、医疗、司法、教育等专业内容时需核对认证，管理范围包括司法执法案件解读、法条解读等。",
+    "advice": "区分报道引用和专业解释。若实质解读法条或案件，核实账号对应资质。只有稿件时标待确认。",
+    "source": "bfact",
+    "section": "第 2 项（2）",
+    "excerpt": "司法执法案件解读、法条解读"
+  },
+  {
+    "id": "BI16",
+    "scope": "bilibili",
+    "stages": [
+      "topic",
+      "script"
+    ],
+    "kind": "必须",
+    "categories": [
+      "news"
+    ],
+    "title": "互联网新闻信息服务许可",
+    "check": "对提供互联网新闻信息采编发布、转载、传播平台服务有许可范围要求，涉及社会公共事务及社会突发事件等。",
+    "advice": "先核实内容性质、提供的服务和许可范围，不能一看到新闻来源就认定未持证。",
+    "source": "bfact",
+    "section": "第 2 项（1）",
+    "excerpt": "应当取得互联网新闻信息服务许可"
+  }
+]

@@ -1,0 +1,24 @@
+name: creatorbrain
+services:
+  mcp:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    pull_policy: build
+    image: ${CREATORBRAIN_IMAGE:-creatorbrain:local}
+    ports:
+      - "${CREATORBRAIN_BIND:-127.0.0.1}:${CREATORBRAIN_PORT:-18086}:8000"
+    environment:
+      GIT_REVISION: "${GIT_REVISION:-}"
+    volumes:
+      - type: bind
+        source: ${CREATORBRAIN_HOME:-/home/jzb/docker/CreatorBrain}/data
+        target: /app/data
+    read_only: true
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "python", "-c", "from urllib.request import urlopen; urlopen('http://127.0.0.1:8000/health', timeout=3).close()"]
+      interval: 15s
+      start_period: 10s
+      timeout: 5s
+      retries: 3

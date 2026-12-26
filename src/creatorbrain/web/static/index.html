@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CreatorBrain · 创作者知识库</title>
+<link rel="stylesheet" href="/static/app.css">
+<script src="/static/app.js" defer></script>
+</head>
+<body>
+<section id="login" hidden>
+<form id="auth">
+<div class="logo"><svg viewBox="0 0 36 36"><rect fill="#086653" stroke="none" width="36" height="36" rx="10"/><path stroke="white" d="M7 10Q13 9 18 13Q23 9 29 10V25Q23 24 18 28Q13 24 7 25ZM18 13V28"/><path stroke="#b0e3bc" d="M11 15L14 16M11 19L14 20M22 16L25 15M22 20L25 19"/></svg><span>CreatorBrain</span></div>
+<h1 id="authTitle">管理员登录</h1>
+<div id="setup" hidden>
+<p>在服务所在机器的项目目录获取一次性口令。口令 30 分钟内有效。</p>
+<details id="dockerHelp" open><summary>NAS · Docker</summary>
+<code>docker compose exec mcp python server.py --setup-code</code>
+</details>
+<details id="windowsHelp"><summary>Windows · 本机运行</summary>
+<code>.\.venv\Scripts\python.exe server.py --setup-code</code>
+</details>
+<label>初始化口令<input id="code" autocomplete="one-time-code" spellcheck="false"></label>
+</div>
+<label>管理员密码<input required id="password" type="password" autocomplete="current-password"></label>
+<label id="confirmLabel" hidden>再次输入密码<input id="confirmPassword" type="password" autocomplete="new-password"></label>
+<div role="alert" id="authError"></div>
+<button id="submitAuth" class="btn primary">登录</button>
+</form>
+</section>
+<header id="head" hidden>
+<div class="logo"><svg viewBox="0 0 36 36"><rect fill="#086653" stroke="none" width="36" height="36" rx="10"/><path stroke="white" d="M7 10Q13 9 18 13Q23 9 29 10V25Q23 24 18 28Q13 24 7 25ZM18 13V28"/><path stroke="#b0e3bc" d="M11 15L14 16M11 19L14 20M22 16L25 15M22 20L25 19"/></svg><span>CreatorBrain</span></div>
+<nav><button id="library"><svg viewBox="0 0 24 24"><path d="M4 4v16M9 4v16M14 5l5 14"/></svg>知识库</button><button id="access"><svg viewBox="0 0 24 24"><circle cx="8" cy="15" r="5"/><path d="M12 12l9-9M17 7l3 3M19 5l3 3"/></svg>授权管理</button></nav>
+<div class="row"><span class="user">管理员</span><button id="logout">退出登录</button></div>
+</header>
+<main id="book" hidden><aside>
+<div class="search">
+<div class="field"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6"/></svg><input type="search" id="q" aria-label="搜索资料" placeholder="搜索标题、正文或篇号"><kbd>/</kbd></div>
+<div class="row"><select id="platform" aria-label="平台"><option value="">全部平台</option></select><select id="kind" aria-label="类型"><option value="">全部类型</option><option>平台规范</option><option>生财复盘</option></select></div>
+<select id="group" aria-label="阅读范围"><option value="">仅公共资料</option></select>
+<div class="between"><span id="count" role="status"></span><button id="clear" class="text">清空筛选</button></div></div>
+<div id="results" aria-label="检索结果"></div></aside>
+<section id="read"><div class="tools between" id="toolbar" hidden><button class="mobile text" id="back">‹ 目录</button><small class="crumb" id="crumb"></small><div class="row"><select id="toc" aria-label="本篇目录"></select><button id="size">字号 ＋</button><button id="ref">看出处</button></div></div>
+<article id="body"></article></section></main>
+<section id="keys" hidden><div class="between head"><div><h1>授权管理</h1><p class="muted">每个客户端使用独立的 API Key。更改权限后，下一次请求即生效。</p></div><button class="btn primary" id="new">＋ 新建授权</button></div>
+<p id="empty" hidden></p><table id="keyTable"><thead><tr><th>客户端 / 密钥尾号</th><th>可读范围</th><th>状态</th><th>最近使用</th><th>操作</th></tr></thead><tbody id="clients"></tbody></table>
+<div class="foot"><svg viewBox="0 0 24 24"><path d="M12 2l8 3v7q0 5-8 10-8-5-8-10V5Z"/><path d="M8 12l3 3 5-6"/></svg>MCP 地址 <code id="address"></code><button class="text" id="copyAddress">复制地址</button></div>
+</section>
+<dialog id="pop"></dialog><div id="toast" role="status" hidden></div>
+
+</body></html>
