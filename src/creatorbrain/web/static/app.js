@@ -25,12 +25,13 @@ async function api(path, method = "GET", data) {
     throw new Error("连接中断，请检查服务后重试。");
   }
   const result = await response.json().catch(() => null);
-  if (response.status === 401) showLogin(false, "会话已过期，请重新登录。");
+  if (response.status === 401) showLogin("login", "请用原密码重新登录。");
   if (!response.ok || !result) throw new Error(result?.error || "请求失败，请重试。");
   return result;
 }
 
-function showLogin(first, message = "") {
+function showLogin(mode, message = "") {
+  const first = mode === "setup", blocked = mode === "blocked";
   authenticated = false;
   ++requestId; ++keyRequest;
   clearTimeout(debounce);
@@ -40,21 +41,30 @@ function showLogin(first, message = "") {
   $("q").value = "";
   $("auth").reset();
   $("login").hidden = false;
-  $("setup").hidden = $("confirmLabel").hidden = !first;
-  $("windowsHelp").open = location.port === "29794" && location.hostname === "127.0.0.1";
-  $("dockerHelp").open = !$("windowsHelp").open;
-  $("code").required = $("confirmPassword").required = first;
+  $("credentials").hidden = blocked;
+  $("password").disabled = blocked;
+  $("confirmLabel").hidden = !first;
+  $("confirmPassword").disabled = !first || blocked;
+  $("confirmPassword").required = first;
   $("password").autocomplete = first ? "new-password" : "current-password";
-  $("authTitle").textContent = first ? "设置管理员密码" : "管理员登录";
-  $("submitAuth").textContent = first ? "设置密码并登录" : "登录";
   $("authError").textContent = message;
-  $(first ? "code" : "password").focus();
+  if (blocked) {
+    $("authTitle").textContent = "等待首次设置";
+    $("authHint").textContent = "请先在运行知识库的电脑或指定设备上设置管理员密码，再回到这里点「刷新」。";
+    $("submitAuth").textContent = "刷新";
+    return;
+  }
+  $("authTitle").textContent = first ? "设置管理员密码" : "管理员登录";
+  $("authHint").textContent = first ? "以后用这个密码登录，无需定期更换。" : "此浏览器会记住登录状态 30 天。";
+  $("submitAuth").textContent = first ? "设置密码并登录" : "登录";
+  $("password").focus();
 }
 
 async function start() {
   try {
     const status = await api("session");
-    if (!status.authenticated) return showLogin(!status.ready);
+    if (!status.ready) return showLogin(status.can_setup ? "setup" : "blocked");
+    if (!status.authenticated) return showLogin("login");
     overview = await api("overview");
     authenticated = true;
     $("login").hidden = true;
@@ -67,24 +77,29 @@ async function start() {
     $("address").textContent = location.origin + "/mcp";
     route();
   } catch (error) {
-    showLogin(false, error.message + " 请刷新页面。");
+    showLogin("login", error.message + " 请刷新页面。");
   }
 }
 
 $("auth").onsubmit = async event => {
   event.preventDefault();
-  const first = !$("setup").hidden, password = $("password").value;
+  if ($("credentials").hidden) return start();
+  const first = !$("confirmLabel").hidden, password = $("password").value;
   if (first && password !== $("confirmPassword").value) {
     $("authError").textContent = "两次输入的密码不同。";
     return;
   }
   $("submitAuth").disabled = true;
   try {
-    await api(first ? "setup" : "login", "POST", first ? {password, code: $("code").value} : {password});
+    await api(first ? "setup" : "login", "POST", {password});
     $("auth").reset();
     await start();
   } catch (error) {
-    $("authError").textContent = error.message;
+    if (first && (await api("session").catch(() => null))?.ready) {
+      showLogin("login", "管理员已设置，请直接登录。");
+    } else {
+      $("authError").textContent = error.message;
+    }
   } finally {
     $("submitAuth").disabled = false;
   }

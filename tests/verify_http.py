@@ -110,14 +110,25 @@ def create_config(path):
     return [c["token"] for c in clients]
 
 
-async def web_check(url, setup_code, original):
+async def web_check(url, original):
     async with httpx.AsyncClient(base_url=url, trust_env=False, headers={"X-CreatorBrain": "web"}) as admin:
-        assert (await admin.get("/api/session")).json() == {"ready": False, "authenticated": False}
+        assert (await admin.get("/api/session")).json() == {
+            "ready": False, "authenticated": False, "can_setup": True}
         assert (await admin.get("/api/keys", headers={"Authorization": "Bearer "+original})).status_code == 401
         assert (await admin.post("/api/read", json={"code": "C03"})).status_code == 401
-        assert (await admin.post("/api/setup", json={"code": "wrong", "password": "test"})).status_code == 400
-        auth = {"code": setup_code, "password": secrets.token_urlsafe()}
-        assert (await admin.post("/api/setup", json=auth)).is_success
+        attempts = [{"password": secrets.token_urlsafe()} for _ in range(2)]
+        for headers in ({"X-Forwarded-For": "127.0.0.1"}, {"Host": "example.org"}):
+            assert not (await admin.get("/api/session", headers=headers)).json()["can_setup"]
+            assert (await admin.post("/api/setup", json=attempts[0], headers=headers)).status_code == 403
+        assert (await admin.post("/api/setup", json={"password": "  "})).status_code == 400
+        # 同一份未初始化的授权库只能接受一次设置。
+        results = await asyncio.gather(*(admin.post("/api/setup", json=item) for item in attempts))
+        assert sorted(r.status_code for r in results) == [200, 400]
+        winner = next(i for i, r in enumerate(results) if r.is_success)
+        auth = attempts[winner]
+        assert "Max-Age=2592000" in results[winner].headers["set-cookie"]
+        assert (await admin.get("/api/session")).json() == {
+            "ready": True, "authenticated": True, "can_setup": False}
         assert (await admin.post("/api/setup", json=auth)).status_code == 400
         assert (await admin.post("/api/keys", json={}, headers={"Origin": "https://example.org"})).status_code == 403
         meta = (await admin.get("/api/overview")).json()
@@ -157,10 +168,11 @@ async def web_check(url, setup_code, original):
             assert (await admin.patch(path, json={"state": "active"})).status_code == 400
         assert (await admin.post("/api/logout", json={})).is_success
         assert (await admin.get("/api/keys")).status_code == 401
-        assert (await admin.post("/api/login", json={"password": "wrong"})).status_code == 400
-        assert (await admin.post("/api/login", json={"password": auth["password"]})).is_success
-        print("Web 初始化、会话隔离、在线阅读和授权变更通过")
-        return token
+        assert (await admin.post("/api/login", json=attempts[1 - winner])).status_code == 400
+        login = await admin.post("/api/login", json=auth)
+        assert login.is_success and "Max-Age=2592000" in login.headers["set-cookie"]
+        print("Web 首次设置、30 天登录、会话隔离、在线阅读和授权变更通过")
+        return token, auth["password"]
 
 
 async def local_test(root):
@@ -188,7 +200,6 @@ async def local_test(root):
     cli = [sys.executable, "-B", str(ROOT / "server.py"), "--data-dir", str(root / "data")]
     subprocess.run([*cli, "--import-keys", str(config)], check=True)
     assert subprocess.run([*cli, "--import-keys", str(config)], capture_output=True).returncode != 0
-    setup_code = subprocess.check_output([*cli, "--setup-code"], text=True).strip()
     process = subprocess.Popen([sys.executable, "-B", str(ROOT / "server.py"), "--http",
                                 "--snapshot", str(snapshot), "--data-dir", str(root / "data"), "--port", str(port)],
                                env={**os.environ, "GIT_REVISION": "test-local"})
@@ -205,13 +216,15 @@ async def local_test(root):
                 await asyncio.sleep(0.1)
             else:
                 raise TimeoutError("等待测试服务就绪超时")
-        revoked = await web_check(url, setup_code, tokens[0])
+        revoked, password = await web_check(url, tokens[0])
         version = await check(url, *tokens)
         access_file = root / "data/access.sqlite3"
         raw = access_file.read_bytes()
-        assert all(secret.encode() not in raw for secret in [*tokens, setup_code, revoked])
+        assert all(secret.encode() not in raw for secret in [*tokens, password, revoked])
         with sqlite3.connect(access_file) as db:
             assert db.execute("SELECT count(*) FROM clients WHERE state='revoked'").fetchone()[0] == 1
+            assert db.execute("SELECT count(*) FROM sessions").fetchone()[0] == 1
+            assert 29 * 86400 < db.execute("SELECT expires - unixepoch() FROM sessions").fetchone()[0] <= 30 * 86400
         db.close()
         assert version["git_revision"] == "test-local"
         assert (root / "data" / (version["version"] + ".sqlite3")).read_bytes() == snapshot.read_bytes()

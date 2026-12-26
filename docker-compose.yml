@@ -10,6 +10,8 @@ services:
       - "${CREATORBRAIN_BIND:-127.0.0.1}:${CREATORBRAIN_PORT:-18086}:8000"
     environment:
       GIT_REVISION: "${GIT_REVISION:-}"
+      CREATORBRAIN_BIND: "${CREATORBRAIN_BIND:-127.0.0.1}"
+      CREATORBRAIN_SETUP_IP: "${CREATORBRAIN_SETUP_IP:-}"
     volumes:
       - type: bind
         source: ${CREATORBRAIN_HOME:-/home/jzb/docker/CreatorBrain}/data

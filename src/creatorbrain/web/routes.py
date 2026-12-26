@@ -1,4 +1,6 @@
 """浏览器会话仅用于管理界面。MCP Bearer 密钥不能登录网页。"""
+from ipaddress import ip_address
+import os
 from pathlib import Path
 import sqlite3
 from typing import Literal
@@ -66,7 +68,35 @@ def reply(data, status=200):
     return JSONResponse(data, status, headers=HEADERS)
 
 
+def local_peers():
+    """Docker 将宿主机对回环端口的访问转为来自网桥网关的连接。"""
+    peers = {"127.0.0.1", "::1"}
+    if os.getenv("CREATORBRAIN_BIND") == "127.0.0.1":
+        route = Path("/proc/net/route")
+        if route.is_file():
+            for line in route.read_text().splitlines()[1:]:
+                _, destination, gateway, *_ = line.split()
+                if destination == "00000000" and gateway != "00000000":
+                    peers.add(str(ip_address(bytes.fromhex(gateway)[::-1])))
+    return peers
+
+
 def build_web(access: Access):
+    local = local_peers()
+    trusted = os.getenv("CREATORBRAIN_SETUP_IP")
+    if trusted:
+        trusted = str(ip_address(trusted.strip()))
+
+    def can_setup(request):
+        # 只看实际连接来源。反向代理不能代表访问者认领管理员。
+        if not request.client or any(h in request.headers for h in
+                                     ("forwarded", "x-forwarded-for", "x-real-ip", "x-forwarded-host")):
+            return False
+        peer = request.client.host
+        if trusted and peer == trusted:
+            return True
+        return peer in local and request.url.hostname in {"127.0.0.1", "localhost", "::1"}
+
     for name in FILES:
         if not (ASSETS / name).stat().st_size:
             raise ValueError(f"网页资源为空：{name}")
@@ -81,13 +111,16 @@ def build_web(access: Access):
         path, method = request.url.path, request.method
         session = request.cookies.get(COOKIE, "")
         if path == "/api/session":
-            return reply({"ready": access.ready(), "authenticated": access.signed_in(session)})
+            ready = access.ready()
+            return reply({"ready": ready, "authenticated": access.signed_in(session),
+                          "can_setup": not ready and can_setup(request)})
         if path in ("/api/login", "/api/setup"):
+            if path == "/api/setup" and not can_setup(request):
+                return reply({"error": "请从服务本机或受信任的设备首次设置密码。"}, 403)
             password = data.get("password")
-            code = data.get("code", "")
-            if not isinstance(password, str) or not isinstance(code, str):
+            if not isinstance(password, str):
                 raise ValueError("登录信息不完整。")
-            token = access.setup(code.strip(), password) if path == "/api/setup" else access.login(password)
+            token = access.setup(password) if path == "/api/setup" else access.login(password)
             res = reply({"authenticated": True})
             secure = request.url.scheme == "https" or request.headers.get("origin", "").startswith("https://")
             res.set_cookie(COOKIE, token, max_age=SESSION_SECONDS, httponly=True,

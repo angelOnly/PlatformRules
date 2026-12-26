@@ -20,7 +20,8 @@
 
 - `http_service.py` 将根路径和 `/api/` 分给 `web/routes.py`，将 `/mcp` 分给 MCP SDK。`/health` 检查知识快照与授权库能否读取，未初始化管理员时也可就绪。网页资源缺失会阻止服务启动。无需单独的前端构建或第二个容器。
 - `web/static/` 负责登录、筛选与阅读、客户端管理。`web/reading.py` 复用检索及回读逻辑，按版本取完整文章和依据，禁用原生 HTML 与自动加载的远程图片。登录前的静态文件不含文章内容。
-- `db/access.py` 管理 `/app/data/access.sqlite3`，与各版只读知识快照独立。管理员通过控制台的一次性口令初始化，密码经独立随机盐与 PBKDF2 保存。会话使用随机令牌和 HttpOnly、SameSite=Strict 的 Cookie，HTTPS 下设置 Secure。数据库仅保存会话和 API Key 的摘要、密钥尾号及管理信息。Web 写请求需同源自定义头，MCP 请求必须携带独立 Bearer 凭据。
+- `web/routes.py` 只允许本机入口或部署者指定的设备直接设置首个密码。以实际连接地址判断来源，拒绝带代理转发标记的首次设置请求。Compose 绑定回环地址时也识别经 Docker 网桥网关到达的本机连接。设置完成后可从常用入口登录。
+- `db/access.py` 管理 `/app/data/access.sqlite3`，与各版只读知识快照独立。仅密码为空时允许写入，首次设置和创建会话在同一事务中完成。密码经独立随机盐与 PBKDF2 保存。会话自登录起有效 30 天，退出时立即删除。浏览器用 HttpOnly、SameSite=Strict 的 Cookie 传递随机令牌，HTTPS 下设置 Secure。数据库仅保存会话和 API Key 的摘要、密钥尾号及管理信息。Web 写请求需同源自定义头，MCP 请求必须携带独立 Bearer 凭据。
 - `clients` 表按密钥摘要和状态判断访问权限，同时更新最近使用时间。每次请求重新核对，不缓存客户端授权。仅公共资料对应空组集合，授权失败返回 401。撤销不能恢复，停用可以。`config/settings.py` 保留旧配置的显式导入校验，服务启动不会读取 YAML。
 - `server.py --check` 用于容器启动前预检。`tests/verify_http.py` 在临时数据目录运行真实 HTTP 和 MCP 客户端，`tests/verify.py` 验证原有 stdio 调用。浏览器操作约定见 [Web 页面与权限](design/知识库与授权管理.md)。
 

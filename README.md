@@ -8,7 +8,7 @@
 
 ## Web 管理和在线阅读
 
-同一个 NAS 容器在根路径提供管理员网页，在 `/mcp` 提供给下游的只读接口。先按 [首次登录说明](docs/NAS部署方案/README.md) 获取一次性初始化口令并设置管理员密码。此后在「授权管理」发放、修改、停用和撤销密钥，无需重启或修改 YAML。网页使用独立登录会话，API Key 只用于 MCP。
+同一个 NAS 容器在根路径提供管理员网页，在 `/mcp` 提供给下游的只读接口。首次从[受信任的入口](docs/NAS部署方案/README.md)打开网页，输入两遍自选密码即可登录。此后在「授权管理」发放、修改、停用和撤销密钥，无需重启或修改 YAML。网页使用独立登录会话，API Key 只用于 MCP。
 
 「知识库」默认显示公共资料。本人记录需要选择对应阅读范围，清空筛选回到公共资料。支持检索、平台和类型筛选、章节定位、字号调整和来源查阅。未登录时服务不返回正文。网页只读知识原稿。
 
@@ -59,7 +59,7 @@ $compiler = "plugins/creatorbrain/skills/curate-creator-handbook/scripts/handboo
 .\.venv\Scripts\python.exe -B -X utf8 server.py --http --port 29794 --snapshot build/knowledge.sqlite3
 ```
 
-另开终端在根目录运行 `.\.venv\Scripts\python.exe server.py --setup-code`，取得首次登录用的一次性口令。打开 [本机 Web](http://127.0.0.1:29794/)，初始化后用管理员密码登录。后续不用再生成口令。
+打开 [本机 Web](http://127.0.0.1:29794/)，首次输入两遍管理员密码，点「设置密码并登录」。此浏览器保持登录 30 天。主动退出或到期后，输入一次原密码即可重新登录，无需换密码。
 
 ## 自己查，直接打开离线页
 

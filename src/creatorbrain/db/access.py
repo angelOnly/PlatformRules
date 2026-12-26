@@ -9,8 +9,7 @@ import sqlite3
 import time
 
 
-SESSION_SECONDS = 12 * 3600
-SETUP_SECONDS = 30 * 60
+SESSION_SECONDS = 30 * 24 * 3600
 
 
 def digest(value: str) -> bytes:
@@ -30,7 +29,7 @@ class Access:
             db.executescript("""
                 CREATE TABLE IF NOT EXISTS admin (
                     id INTEGER PRIMARY KEY CHECK (id=1), salt BLOB, password BLOB,
-                    setup BLOB, setup_until INTEGER, imported INTEGER NOT NULL DEFAULT 0
+                    imported INTEGER NOT NULL DEFAULT 0
                 );
                 INSERT OR IGNORE INTO admin(id) VALUES(1);
                 CREATE TABLE IF NOT EXISTS sessions (
@@ -59,28 +58,16 @@ class Access:
         with self.connect() as db:
             return db.execute("SELECT password IS NOT NULL FROM admin WHERE id=1").fetchone()[0] == 1
 
-    def setup_code(self):
-        # 仅本机或容器控制台可生成，启动日志中不打印口令。
-        code = secrets.token_urlsafe(24)
-        with self.connect() as db:
-            changed = db.execute("UPDATE admin SET setup=?, setup_until=? WHERE password IS NULL",
-                                 (digest(code), int(time.time()) + SETUP_SECONDS))
-            if not changed.rowcount:
-                raise ValueError("管理员已初始化，请直接登录。")
-        return code
-
-    def setup(self, code: str, password: str):
+    def setup(self, password: str):
         if not password.strip():
             raise ValueError("请输入管理员密码。")
         salt = secrets.token_bytes(16)
         with self.connect() as db:
-            # 验证与消费口令在同一次条件更新中完成，防止重复初始化。
-            updated = db.execute("""
-                UPDATE admin SET salt=?, password=?, setup=NULL, setup_until=NULL
-                WHERE password IS NULL AND setup=? AND setup_until>?
-            """, (salt, password_hash(password, salt), digest(code), int(time.time())))
+            # 两个页面同时提交时，只有第一个能写入。已设置的密码不会被覆盖。
+            updated = db.execute("UPDATE admin SET salt=?, password=? WHERE id=1 AND password IS NULL",
+                                 (salt, password_hash(password, salt)))
             if not updated.rowcount:
-                raise ValueError("初始化口令无效、已使用或已过期，请重新确认。")
+                raise ValueError("管理员已设置，请直接登录。")
             return self._session(db)
 
     def login(self, password: str):

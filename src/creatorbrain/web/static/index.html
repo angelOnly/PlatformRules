@@ -12,18 +12,11 @@
 <form id="auth">
 <div class="logo"><svg viewBox="0 0 36 36"><rect fill="#086653" stroke="none" width="36" height="36" rx="10"/><path stroke="white" d="M7 10Q13 9 18 13Q23 9 29 10V25Q23 24 18 28Q13 24 7 25ZM18 13V28"/><path stroke="#b0e3bc" d="M11 15L14 16M11 19L14 20M22 16L25 15M22 20L25 19"/></svg><span>CreatorBrain</span></div>
 <h1 id="authTitle">管理员登录</h1>
-<div id="setup" hidden>
-<p>在服务所在机器的项目目录获取一次性口令。口令 30 分钟内有效。</p>
-<details id="dockerHelp" open><summary>NAS · Docker</summary>
-<code>docker compose exec mcp python server.py --setup-code</code>
-</details>
-<details id="windowsHelp"><summary>Windows · 本机运行</summary>
-<code>.\.venv\Scripts\python.exe server.py --setup-code</code>
-</details>
-<label>初始化口令<input id="code" autocomplete="one-time-code" spellcheck="false"></label>
-</div>
+<p id="authHint"></p>
+<div id="credentials">
 <label>管理员密码<input required id="password" type="password" autocomplete="current-password"></label>
 <label id="confirmLabel" hidden>再次输入密码<input id="confirmPassword" type="password" autocomplete="new-password"></label>
+</div>
 <div role="alert" id="authError"></div>
 <button id="submitAuth" class="btn primary">登录</button>
 </form>
